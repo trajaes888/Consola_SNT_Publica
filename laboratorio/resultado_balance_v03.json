@@ -1,11 +1,11 @@
 {
   "version": "Balance V0.3 experimental",
-  "corte": "2026-12-09T13:07:05.420745-05:00",
+  "corte": "2026-12-09T14:45:39.149308-05:00",
   "cortes_fuentes": {
-    "demanda": "2026-12-09T13:07:05.420745-05:00",
-    "termico": "2026-12-09T13:07:05.420745-05:00",
-    "hidraulico": "2026-12-09T13:07:05.420745-05:00",
-    "interconexiones": "2026-12-09T13:07:05.420745-05:00"
+    "demanda": "2026-12-09T14:45:39.149308-05:00",
+    "termico": "2026-12-09T14:45:39.149308-05:00",
+    "hidraulico": "2026-12-09T14:45:39.149308-05:00",
+    "interconexiones": "2026-12-09T14:45:39.149308-05:00"
   },
   "cortes_desalineados": false,
   "horas": [
@@ -80,23 +80,23 @@
         "estres": {
           "diferencia_minima_mw": -496.5515,
           "hora_minima": "16:00",
-          "diferencia_integrada_mwh": -8939.0,
+          "diferencia_integrada_mwh": -8901.29,
           "demanda_pico_mw": 5314.79,
-          "oferta_media_mw": 4083.87
+          "oferta_media_mw": 4071.66
         },
         "central": {
           "diferencia_minima_mw": -26.5293,
           "hora_minima": "17:00",
-          "diferencia_integrada_mwh": -113.45,
+          "diferencia_integrada_mwh": -75.74,
           "demanda_pico_mw": 5217.28,
-          "oferta_media_mw": 4364.98
+          "oferta_media_mw": 4352.77
         },
         "favorable": {
           "diferencia_minima_mw": 243.196,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 8497.67,
+          "diferencia_integrada_mwh": 8535.37,
           "demanda_pico_mw": 4878.01,
-          "oferta_media_mw": 4483.39
+          "oferta_media_mw": 4471.18
         }
       },
       "intervalos": [
@@ -1213,37 +1213,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4935.81,
-              "termica_mw": 1158.85,
-              "hidraulica_mw": 3369.47,
+              "demanda_servida_mw": 4709.55,
+              "termica_mw": 1191.35,
+              "hidraulica_mw": 3135.1,
               "renovable_mw": 21.1905,
               "importacion_mw": 0.0,
               "exportacion_mw": 10.905,
-              "generacion_nacional_mw": 4549.5105,
-              "oferta_neta_referencia_mw": 4538.6055,
-              "diferencia_referencia_mw": -397.2045
+              "generacion_nacional_mw": 4347.6405,
+              "oferta_neta_referencia_mw": 4336.7355,
+              "diferencia_referencia_mw": -372.8145
             },
             "central": {
-              "demanda_servida_mw": 4865.63,
-              "termica_mw": 1200.31,
-              "hidraulica_mw": 3622.2,
+              "demanda_servida_mw": 4639.37,
+              "termica_mw": 1232.81,
+              "hidraulica_mw": 3387.83,
               "renovable_mw": 46.9298,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4869.4398,
-              "oferta_neta_referencia_mw": 4869.4398,
-              "diferencia_referencia_mw": 3.8098
+              "generacion_nacional_mw": 4667.5698,
+              "oferta_neta_referencia_mw": 4667.5698,
+              "diferencia_referencia_mw": 28.1998
             },
             "favorable": {
-              "demanda_servida_mw": 4613.52,
-              "termica_mw": 1213.2,
-              "hidraulica_mw": 3652.36,
+              "demanda_servida_mw": 4387.27,
+              "termica_mw": 1245.69,
+              "hidraulica_mw": 3417.99,
               "renovable_mw": 75.0079,
               "importacion_mw": 13.893,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4940.5679,
-              "oferta_neta_referencia_mw": 4954.4609,
-              "diferencia_referencia_mw": 340.9409
+              "generacion_nacional_mw": 4738.6879,
+              "oferta_neta_referencia_mw": 4752.5809,
+              "diferencia_referencia_mw": 365.3109
             }
           },
           "intercambio_estadistico_neto_mw": 0.4311
@@ -1254,37 +1254,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5019.66,
-              "termica_mw": 1167.36,
-              "hidraulica_mw": 3391.59,
+              "demanda_servida_mw": 4771.6,
+              "termica_mw": 1204.14,
+              "hidraulica_mw": 3128.92,
               "renovable_mw": 29.2805,
               "importacion_mw": 0.0,
               "exportacion_mw": 13.706,
-              "generacion_nacional_mw": 4588.2305,
-              "oferta_neta_referencia_mw": 4574.5245,
-              "diferencia_referencia_mw": -445.1355
+              "generacion_nacional_mw": 4362.3405,
+              "oferta_neta_referencia_mw": 4348.6345,
+              "diferencia_referencia_mw": -422.9655
             },
             "central": {
-              "demanda_servida_mw": 4936.96,
-              "termica_mw": 1191.35,
-              "hidraulica_mw": 3698.89,
+              "demanda_servida_mw": 4688.9,
+              "termica_mw": 1228.12,
+              "hidraulica_mw": 3436.23,
               "renovable_mw": 43.0551,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4933.2951,
-              "oferta_neta_referencia_mw": 4933.2951,
-              "diferencia_referencia_mw": -3.6649
+              "generacion_nacional_mw": 4707.4051,
+              "oferta_neta_referencia_mw": 4707.4051,
+              "diferencia_referencia_mw": 18.5051
             },
             "favorable": {
-              "demanda_servida_mw": 4630.13,
-              "termica_mw": 1208.96,
-              "hidraulica_mw": 3756.71,
+              "demanda_servida_mw": 4382.07,
+              "termica_mw": 1245.73,
+              "hidraulica_mw": 3494.05,
               "renovable_mw": 70.3897,
               "importacion_mw": 9.026,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5036.0597,
-              "oferta_neta_referencia_mw": 5045.0857,
-              "diferencia_referencia_mw": 414.9557
+              "generacion_nacional_mw": 4810.1697,
+              "oferta_neta_referencia_mw": 4819.1957,
+              "diferencia_referencia_mw": 437.1257
             }
           },
           "intercambio_estadistico_neto_mw": -1.0024
@@ -1295,37 +1295,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5009.38,
-              "termica_mw": 1196.28,
-              "hidraulica_mw": 3405.43,
+              "demanda_servida_mw": 4822.18,
+              "termica_mw": 1216.84,
+              "hidraulica_mw": 3226.54,
               "renovable_mw": 32.4468,
               "importacion_mw": 0.0,
               "exportacion_mw": 37.35,
-              "generacion_nacional_mw": 4634.1568,
-              "oferta_neta_referencia_mw": 4596.8068,
-              "diferencia_referencia_mw": -412.5732
+              "generacion_nacional_mw": 4475.8268,
+              "oferta_neta_referencia_mw": 4438.4768,
+              "diferencia_referencia_mw": -383.7032
             },
             "central": {
-              "demanda_servida_mw": 4963.99,
-              "termica_mw": 1208.23,
-              "hidraulica_mw": 3697.0,
+              "demanda_servida_mw": 4776.78,
+              "termica_mw": 1228.79,
+              "hidraulica_mw": 3518.1,
               "renovable_mw": 37.7977,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4943.0277,
-              "oferta_neta_referencia_mw": 4943.0277,
-              "diferencia_referencia_mw": -20.9623
+              "generacion_nacional_mw": 4784.6877,
+              "oferta_neta_referencia_mw": 4784.6877,
+              "diferencia_referencia_mw": 7.9077
             },
             "favorable": {
-              "demanda_servida_mw": 4668.14,
-              "termica_mw": 1225.77,
-              "hidraulica_mw": 3726.56,
+              "demanda_servida_mw": 4480.94,
+              "termica_mw": 1246.33,
+              "hidraulica_mw": 3547.66,
               "renovable_mw": 58.1829,
               "importacion_mw": 27.667,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5010.5129,
-              "oferta_neta_referencia_mw": 5038.1799,
-              "diferencia_referencia_mw": 370.0399
+              "generacion_nacional_mw": 4852.1729,
+              "oferta_neta_referencia_mw": 4879.8399,
+              "diferencia_referencia_mw": 398.8999
             }
           },
           "intercambio_estadistico_neto_mw": -2.2263
@@ -2072,17 +2072,17 @@
       "sensibilidad_mazar_diaria": {
         "v3": {
           "estado": "sensibilidad_experimental_no_despacho",
-          "energia_mazar_mwh": 613.1423158646994,
-          "referencia_mazar_mwh": 761.8718809539557,
-          "delta_nacional_mwh": -148.7295650892563,
-          "media_nacional_mw": 3119.6787681212813
+          "energia_mazar_mwh": 613.1423158646955,
+          "referencia_mazar_mwh": 758.4396958110905,
+          "delta_nacional_mwh": -145.29737994639493,
+          "media_nacional_mw": 3105.739900835567
         },
         "v4": {
           "estado": "sensibilidad_experimental_no_despacho",
-          "energia_mazar_mwh": 826.9328841403742,
-          "referencia_mazar_mwh": 761.8718809539557,
-          "delta_nacional_mwh": 65.06100318641847,
-          "media_nacional_mw": 3128.586708466101
+          "energia_mazar_mwh": 826.9328841403714,
+          "referencia_mazar_mwh": 758.4396958110905,
+          "delta_nacional_mwh": 68.49318832928088,
+          "media_nacional_mw": 3114.6478411803864
         }
       }
     },
@@ -2094,23 +2094,23 @@
         "estres": {
           "diferencia_minima_mw": -714.8386,
           "hora_minima": "20:00",
-          "diferencia_integrada_mwh": -12952.05,
+          "diferencia_integrada_mwh": -12933.19,
           "demanda_pico_mw": 5314.79,
-          "oferta_media_mw": 3936.04
+          "oferta_media_mw": 3929.93
         },
         "central": {
           "diferencia_minima_mw": -17.7993,
           "hora_minima": "17:00",
-          "diferencia_integrada_mwh": -0.73,
+          "diferencia_integrada_mwh": 18.13,
           "demanda_pico_mw": 5173.21,
-          "oferta_media_mw": 4345.75
+          "oferta_media_mw": 4339.64
         },
         "favorable": {
           "diferencia_minima_mw": 366.616,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 12592.18,
+          "diferencia_integrada_mwh": 12611.06,
           "demanda_pico_mw": 4664.32,
-          "oferta_media_mw": 4509.87
+          "oferta_media_mw": 4503.77
         }
       },
       "intervalos": [
@@ -3227,37 +3227,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4937.57,
-              "termica_mw": 1135.83,
-              "hidraulica_mw": 3228.03,
+              "demanda_servida_mw": 4824.45,
+              "termica_mw": 1152.08,
+              "hidraulica_mw": 3110.84,
               "renovable_mw": 21.1905,
               "importacion_mw": 0.0,
               "exportacion_mw": 10.905,
-              "generacion_nacional_mw": 4385.0505,
-              "oferta_neta_referencia_mw": 4374.1455,
-              "diferencia_referencia_mw": -563.4245
+              "generacion_nacional_mw": 4284.1105,
+              "oferta_neta_referencia_mw": 4273.2055,
+              "diferencia_referencia_mw": -551.2445
             },
             "central": {
-              "demanda_servida_mw": 4832.3,
-              "termica_mw": 1198.02,
-              "hidraulica_mw": 3607.11,
+              "demanda_servida_mw": 4719.18,
+              "termica_mw": 1214.27,
+              "hidraulica_mw": 3489.93,
               "renovable_mw": 46.9298,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4852.0598,
-              "oferta_neta_referencia_mw": 4852.0598,
-              "diferencia_referencia_mw": 19.7598
+              "generacion_nacional_mw": 4751.1298,
+              "oferta_neta_referencia_mw": 4751.1298,
+              "diferencia_referencia_mw": 31.9498
             },
             "favorable": {
-              "demanda_servida_mw": 4454.15,
-              "termica_mw": 1217.35,
-              "hidraulica_mw": 3652.36,
+              "demanda_servida_mw": 4341.02,
+              "termica_mw": 1233.6,
+              "hidraulica_mw": 3535.18,
               "renovable_mw": 75.0079,
               "importacion_mw": 13.893,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4944.7179,
-              "oferta_neta_referencia_mw": 4958.6109,
-              "diferencia_referencia_mw": 504.4609
+              "generacion_nacional_mw": 4843.7879,
+              "oferta_neta_referencia_mw": 4857.6809,
+              "diferencia_referencia_mw": 516.6609
             }
           },
           "intercambio_estadistico_neto_mw": 0.4311
@@ -3268,37 +3268,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5019.66,
-              "termica_mw": 1154.76,
-              "hidraulica_mw": 3209.02,
+              "demanda_servida_mw": 4895.63,
+              "termica_mw": 1173.15,
+              "hidraulica_mw": 3077.69,
               "renovable_mw": 29.2805,
               "importacion_mw": 0.0,
               "exportacion_mw": 13.706,
-              "generacion_nacional_mw": 4393.0605,
-              "oferta_neta_referencia_mw": 4379.3545,
-              "diferencia_referencia_mw": -640.3055
+              "generacion_nacional_mw": 4280.1205,
+              "oferta_neta_referencia_mw": 4266.4145,
+              "diferencia_referencia_mw": -629.2155
             },
             "central": {
-              "demanda_servida_mw": 4895.61,
-              "termica_mw": 1190.74,
-              "hidraulica_mw": 3669.98,
+              "demanda_servida_mw": 4771.58,
+              "termica_mw": 1209.13,
+              "hidraulica_mw": 3538.65,
               "renovable_mw": 43.0551,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4903.7751,
-              "oferta_neta_referencia_mw": 4903.7751,
-              "diferencia_referencia_mw": 8.1651
+              "generacion_nacional_mw": 4790.8351,
+              "oferta_neta_referencia_mw": 4790.8351,
+              "diferencia_referencia_mw": 19.2551
             },
             "favorable": {
-              "demanda_servida_mw": 4435.37,
-              "termica_mw": 1217.15,
-              "hidraulica_mw": 3756.71,
+              "demanda_servida_mw": 4311.33,
+              "termica_mw": 1235.54,
+              "hidraulica_mw": 3625.38,
               "renovable_mw": 70.3897,
               "importacion_mw": 9.026,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5044.2497,
-              "oferta_neta_referencia_mw": 5053.2757,
-              "diferencia_referencia_mw": 617.9057
+              "generacion_nacional_mw": 4931.3097,
+              "oferta_neta_referencia_mw": 4940.3357,
+              "diferencia_referencia_mw": 629.0057
             }
           },
           "intercambio_estadistico_neto_mw": -1.0024
@@ -3309,37 +3309,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5010.7,
-              "termica_mw": 1181.54,
-              "hidraulica_mw": 3258.07,
+              "demanda_servida_mw": 4917.09,
+              "termica_mw": 1191.82,
+              "hidraulica_mw": 3168.62,
               "renovable_mw": 32.4468,
               "importacion_mw": 0.0,
               "exportacion_mw": 37.35,
-              "generacion_nacional_mw": 4472.0568,
-              "oferta_neta_referencia_mw": 4434.7068,
-              "diferencia_referencia_mw": -575.9932
+              "generacion_nacional_mw": 4392.8868,
+              "oferta_neta_referencia_mw": 4355.5368,
+              "diferencia_referencia_mw": -561.5532
             },
             "central": {
-              "demanda_servida_mw": 4942.6,
-              "termica_mw": 1199.45,
-              "hidraulica_mw": 3695.41,
+              "demanda_servida_mw": 4849.0,
+              "termica_mw": 1209.73,
+              "hidraulica_mw": 3605.97,
               "renovable_mw": 37.7977,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4932.6577,
-              "oferta_neta_referencia_mw": 4932.6577,
-              "diferencia_referencia_mw": -9.9423
+              "generacion_nacional_mw": 4853.4977,
+              "oferta_neta_referencia_mw": 4853.4977,
+              "diferencia_referencia_mw": 4.4977
             },
             "favorable": {
-              "demanda_servida_mw": 4498.84,
-              "termica_mw": 1225.77,
-              "hidraulica_mw": 3739.75,
+              "demanda_servida_mw": 4405.23,
+              "termica_mw": 1236.05,
+              "hidraulica_mw": 3650.31,
               "renovable_mw": 58.1829,
               "importacion_mw": 27.667,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5023.7029,
-              "oferta_neta_referencia_mw": 5051.3699,
-              "diferencia_referencia_mw": 552.5299
+              "generacion_nacional_mw": 4944.5429,
+              "oferta_neta_referencia_mw": 4972.2099,
+              "diferencia_referencia_mw": 566.9799
             }
           },
           "intercambio_estadistico_neto_mw": -2.2263
@@ -4086,17 +4086,17 @@
       "sensibilidad_mazar_diaria": {
         "v3": {
           "estado": "sensibilidad_experimental_no_despacho",
-          "energia_mazar_mwh": 478.10246409607544,
-          "referencia_mazar_mwh": 760.2586884341854,
-          "delta_nacional_mwh": -282.15622433810995,
-          "media_nacional_mw": 3107.500573985912
+          "energia_mazar_mwh": 478.1024640960733,
+          "referencia_mazar_mwh": 758.5426720285941,
+          "delta_nacional_mwh": -280.4402079325208,
+          "media_nacional_mw": 3100.531449669478
         },
         "v4": {
           "estado": "sensibilidad_experimental_no_despacho",
-          "energia_mazar_mwh": 729.3474412917446,
-          "referencia_mazar_mwh": 760.2586884341854,
-          "delta_nacional_mwh": -30.911247142440743,
-          "media_nacional_mw": 3117.969114702398
+          "energia_mazar_mwh": 729.3474412917465,
+          "referencia_mazar_mwh": 758.5426720285941,
+          "delta_nacional_mwh": -29.195230736847634,
+          "media_nacional_mw": 3110.999990385965
         }
       }
     },
@@ -4108,23 +4108,23 @@
         "estres": {
           "diferencia_minima_mw": -613.7691,
           "hora_minima": "23:30",
-          "diferencia_integrada_mwh": -4150.5,
+          "diferencia_integrada_mwh": -4137.92,
           "demanda_pico_mw": 4843.94,
-          "oferta_media_mw": 3910.83
+          "oferta_media_mw": 3906.76
         },
         "central": {
-          "diferencia_minima_mw": -11.9128,
-          "hora_minima": "13:30",
-          "diferencia_integrada_mwh": -72.31,
+          "diferencia_minima_mw": -9.8204,
+          "hora_minima": "17:00",
+          "diferencia_integrada_mwh": -59.74,
           "demanda_pico_mw": 4771.42,
-          "oferta_media_mw": 4012.49
+          "oferta_media_mw": 4008.42
         },
         "favorable": {
-          "diferencia_minima_mw": 37.1449,
-          "hora_minima": "13:30",
-          "diferencia_integrada_mwh": 4012.19,
+          "diferencia_minima_mw": 43.5513,
+          "hora_minima": "15:00",
+          "diferencia_integrada_mwh": 4024.75,
           "demanda_pico_mw": 4704.58,
-          "oferta_media_mw": 4113.25
+          "oferta_media_mw": 4109.18
         }
       },
       "intervalos": [
@@ -5241,37 +5241,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4350.85,
-              "termica_mw": 1205.47,
-              "hidraulica_mw": 3067.79,
+              "demanda_servida_mw": 4275.43,
+              "termica_mw": 1216.31,
+              "hidraulica_mw": 2989.67,
               "renovable_mw": 38.0726,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4311.3326,
-              "oferta_neta_referencia_mw": 4311.3326,
-              "diferencia_referencia_mw": -39.5174
+              "generacion_nacional_mw": 4244.0526,
+              "oferta_neta_referencia_mw": 4244.0526,
+              "diferencia_referencia_mw": -31.3774
             },
             "central": {
-              "demanda_servida_mw": 4348.25,
-              "termica_mw": 1206.22,
-              "hidraulica_mw": 3072.94,
+              "demanda_servida_mw": 4272.83,
+              "termica_mw": 1217.06,
+              "hidraulica_mw": 2994.81,
               "renovable_mw": 57.1772,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4336.3372,
-              "oferta_neta_referencia_mw": 4336.3372,
-              "diferencia_referencia_mw": -11.9128
+              "generacion_nacional_mw": 4269.0472,
+              "oferta_neta_referencia_mw": 4269.0472,
+              "diferencia_referencia_mw": -3.7828
             },
             "favorable": {
-              "demanda_servida_mw": 4345.65,
-              "termica_mw": 1206.98,
-              "hidraulica_mw": 3078.09,
+              "demanda_servida_mw": 4270.24,
+              "termica_mw": 1217.81,
+              "hidraulica_mw": 2999.96,
               "renovable_mw": 76.2819,
               "importacion_mw": 21.443,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4361.3519,
-              "oferta_neta_referencia_mw": 4382.7949,
-              "diferencia_referencia_mw": 37.1449
+              "generacion_nacional_mw": 4294.0519,
+              "oferta_neta_referencia_mw": 4315.4949,
+              "diferencia_referencia_mw": 45.2549
             }
           },
           "intercambio_estadistico_neto_mw": 10.7215
@@ -5282,37 +5282,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4400.39,
-              "termica_mw": 1200.83,
-              "hidraulica_mw": 3103.3,
+              "demanda_servida_mw": 4317.71,
+              "termica_mw": 1213.09,
+              "hidraulica_mw": 3015.75,
               "renovable_mw": 45.5511,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4349.6811,
-              "oferta_neta_referencia_mw": 4349.6811,
-              "diferencia_referencia_mw": -50.7089
+              "generacion_nacional_mw": 4274.3911,
+              "oferta_neta_referencia_mw": 4274.3911,
+              "diferencia_referencia_mw": -43.3189
             },
             "central": {
-              "demanda_servida_mw": 4380.72,
-              "termica_mw": 1202.24,
-              "hidraulica_mw": 3112.05,
+              "demanda_servida_mw": 4298.03,
+              "termica_mw": 1214.49,
+              "hidraulica_mw": 3024.5,
               "renovable_mw": 61.3032,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4375.5932,
-              "oferta_neta_referencia_mw": 4375.5932,
-              "diferencia_referencia_mw": -5.1268
+              "generacion_nacional_mw": 4300.2932,
+              "oferta_neta_referencia_mw": 4300.2932,
+              "diferencia_referencia_mw": 2.2632
             },
             "favorable": {
-              "demanda_servida_mw": 4361.04,
-              "termica_mw": 1203.64,
-              "hidraulica_mw": 3120.8,
+              "demanda_servida_mw": 4278.36,
+              "termica_mw": 1215.9,
+              "hidraulica_mw": 3033.25,
               "renovable_mw": 77.0554,
               "importacion_mw": 8.67,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4401.4954,
-              "oferta_neta_referencia_mw": 4410.1654,
-              "diferencia_referencia_mw": 49.1254
+              "generacion_nacional_mw": 4326.2054,
+              "oferta_neta_referencia_mw": 4334.8754,
+              "diferencia_referencia_mw": 56.5154
             }
           },
           "intercambio_estadistico_neto_mw": 4.335
@@ -5323,37 +5323,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4396.43,
-              "termica_mw": 1191.6,
-              "hidraulica_mw": 3097.77,
+              "demanda_servida_mw": 4334.02,
+              "termica_mw": 1198.46,
+              "hidraulica_mw": 3038.14,
               "renovable_mw": 45.7551,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4335.1251,
-              "oferta_neta_referencia_mw": 4335.1251,
-              "diferencia_referencia_mw": -61.3049
+              "generacion_nacional_mw": 4282.3551,
+              "oferta_neta_referencia_mw": 4282.3551,
+              "diferencia_referencia_mw": -51.6649
             },
             "central": {
-              "demanda_servida_mw": 4368.69,
-              "termica_mw": 1198.9,
-              "hidraulica_mw": 3109.02,
+              "demanda_servida_mw": 4306.29,
+              "termica_mw": 1205.76,
+              "hidraulica_mw": 3049.39,
               "renovable_mw": 56.7636,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4364.6836,
-              "oferta_neta_referencia_mw": 4364.6836,
-              "diferencia_referencia_mw": -4.0064
+              "generacion_nacional_mw": 4311.9136,
+              "oferta_neta_referencia_mw": 4311.9136,
+              "diferencia_referencia_mw": 5.6236
             },
             "favorable": {
-              "demanda_servida_mw": 4340.97,
-              "termica_mw": 1206.21,
-              "hidraulica_mw": 3120.27,
+              "demanda_servida_mw": 4278.57,
+              "termica_mw": 1213.07,
+              "hidraulica_mw": 3060.64,
               "renovable_mw": 67.7721,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4394.2521,
-              "oferta_neta_referencia_mw": 4394.2521,
-              "diferencia_referencia_mw": 53.2821
+              "generacion_nacional_mw": 4341.4821,
+              "oferta_neta_referencia_mw": 4341.4821,
+              "diferencia_referencia_mw": 62.9121
             }
           },
           "intercambio_estadistico_neto_mw": 0.0
@@ -6114,23 +6114,23 @@
         "estres": {
           "diferencia_minima_mw": -444.744,
           "hora_minima": "08:30",
-          "diferencia_integrada_mwh": -5465.29,
+          "diferencia_integrada_mwh": -5455.87,
           "demanda_pico_mw": 4770.24,
-          "oferta_media_mw": 3710.81
+          "oferta_media_mw": 3707.76
         },
         "central": {
           "diferencia_minima_mw": -21.9729,
           "hora_minima": "16:00",
-          "diferencia_integrada_mwh": -73.92,
+          "diferencia_integrada_mwh": -64.5,
           "demanda_pico_mw": 4745.85,
-          "oferta_media_mw": 3884.29
+          "oferta_media_mw": 3881.23
         },
         "favorable": {
           "diferencia_minima_mw": -1.009,
           "hora_minima": "23:30",
-          "diferencia_integrada_mwh": 5356.02,
+          "diferencia_integrada_mwh": 5365.44,
           "demanda_pico_mw": 4721.45,
-          "oferta_media_mw": 4059.37
+          "oferta_media_mw": 4056.32
         }
       },
       "intervalos": [
@@ -7247,37 +7247,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4178.69,
-              "termica_mw": 1098.67,
-              "hidraulica_mw": 2709.01,
+              "demanda_servida_mw": 4122.13,
+              "termica_mw": 1106.79,
+              "hidraulica_mw": 2650.42,
               "renovable_mw": 60.9542,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 3868.6342,
-              "oferta_neta_referencia_mw": 3868.6342,
-              "diferencia_referencia_mw": -310.0558
+              "generacion_nacional_mw": 3818.1642,
+              "oferta_neta_referencia_mw": 3818.1642,
+              "diferencia_referencia_mw": -303.9658
             },
             "central": {
-              "demanda_servida_mw": 4085.12,
-              "termica_mw": 1154.71,
-              "hidraulica_mw": 2852.09,
+              "demanda_servida_mw": 4028.56,
+              "termica_mw": 1162.83,
+              "hidraulica_mw": 2793.5,
               "renovable_mw": 66.135,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4072.935,
-              "oferta_neta_referencia_mw": 4072.935,
-              "diferencia_referencia_mw": -12.185
+              "generacion_nacional_mw": 4022.465,
+              "oferta_neta_referencia_mw": 4022.465,
+              "diferencia_referencia_mw": -6.095
             },
             "favorable": {
-              "demanda_servida_mw": 3991.54,
-              "termica_mw": 1210.75,
-              "hidraulica_mw": 2995.17,
+              "demanda_servida_mw": 3934.98,
+              "termica_mw": 1218.88,
+              "hidraulica_mw": 2936.58,
               "renovable_mw": 71.3157,
               "importacion_mw": 25.308,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4277.2357,
-              "oferta_neta_referencia_mw": 4302.5437,
-              "diferencia_referencia_mw": 311.0037
+              "generacion_nacional_mw": 4226.7757,
+              "oferta_neta_referencia_mw": 4252.0837,
+              "diferencia_referencia_mw": 317.1037
             }
           },
           "intercambio_estadistico_neto_mw": 12.654
@@ -7288,37 +7288,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4155.5,
-              "termica_mw": 1108.44,
-              "hidraulica_mw": 2742.26,
+              "demanda_servida_mw": 4093.49,
+              "termica_mw": 1117.63,
+              "hidraulica_mw": 2676.6,
               "renovable_mw": 58.4206,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 3909.1206,
-              "oferta_neta_referencia_mw": 3909.1206,
-              "diferencia_referencia_mw": -246.3794
+              "generacion_nacional_mw": 3852.6506,
+              "oferta_neta_referencia_mw": 3852.6506,
+              "diferencia_referencia_mw": -240.8394
             },
             "central": {
-              "demanda_servida_mw": 4084.79,
-              "termica_mw": 1160.17,
-              "hidraulica_mw": 2855.55,
+              "demanda_servida_mw": 4022.78,
+              "termica_mw": 1169.36,
+              "hidraulica_mw": 2789.88,
               "renovable_mw": 59.6869,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4075.4069,
-              "oferta_neta_referencia_mw": 4075.4069,
-              "diferencia_referencia_mw": -9.3831
+              "generacion_nacional_mw": 4018.9269,
+              "oferta_neta_referencia_mw": 4018.9269,
+              "diferencia_referencia_mw": -3.8531
             },
             "favorable": {
-              "demanda_servida_mw": 4014.08,
-              "termica_mw": 1211.91,
-              "hidraulica_mw": 2968.83,
+              "demanda_servida_mw": 3952.07,
+              "termica_mw": 1221.1,
+              "hidraulica_mw": 2903.16,
               "renovable_mw": 60.9531,
               "importacion_mw": 18.4,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4241.6931,
-              "oferta_neta_referencia_mw": 4260.0931,
-              "diferencia_referencia_mw": 246.0131
+              "generacion_nacional_mw": 4185.2131,
+              "oferta_neta_referencia_mw": 4203.6131,
+              "diferencia_referencia_mw": 251.5431
             }
           },
           "intercambio_estadistico_neto_mw": 9.2
@@ -7329,37 +7329,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4247.13,
-              "termica_mw": 1127.42,
-              "hidraulica_mw": 2743.91,
+              "demanda_servida_mw": 4200.33,
+              "termica_mw": 1132.56,
+              "hidraulica_mw": 2699.18,
               "renovable_mw": 56.4964,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 3927.8264,
-              "oferta_neta_referencia_mw": 3927.8264,
-              "diferencia_referencia_mw": -319.3036
+              "generacion_nacional_mw": 3888.2364,
+              "oferta_neta_referencia_mw": 3888.2364,
+              "diferencia_referencia_mw": -312.0936
             },
             "central": {
-              "demanda_servida_mw": 4133.3,
-              "termica_mw": 1171.73,
-              "hidraulica_mw": 2889.06,
+              "demanda_servida_mw": 4086.5,
+              "termica_mw": 1176.87,
+              "hidraulica_mw": 2844.34,
               "renovable_mw": 57.1665,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4117.9565,
-              "oferta_neta_referencia_mw": 4117.9565,
-              "diferencia_referencia_mw": -15.3435
+              "generacion_nacional_mw": 4078.3765,
+              "oferta_neta_referencia_mw": 4078.3765,
+              "diferencia_referencia_mw": -8.1235
             },
             "favorable": {
-              "demanda_servida_mw": 4019.47,
-              "termica_mw": 1216.03,
-              "hidraulica_mw": 3034.22,
+              "demanda_servida_mw": 3972.67,
+              "termica_mw": 1221.17,
+              "hidraulica_mw": 2989.49,
               "renovable_mw": 57.8365,
               "importacion_mw": 28.325,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4308.0865,
-              "oferta_neta_referencia_mw": 4336.4115,
-              "diferencia_referencia_mw": 316.9415
+              "generacion_nacional_mw": 4268.4965,
+              "oferta_neta_referencia_mw": 4296.8215,
+              "diferencia_referencia_mw": 324.1515
             }
           },
           "intercambio_estadistico_neto_mw": 14.1625
@@ -8120,23 +8120,23 @@
         "estres": {
           "diferencia_minima_mw": -853.5086,
           "hora_minima": "20:00",
-          "diferencia_integrada_mwh": -15359.85,
+          "diferencia_integrada_mwh": -15352.32,
           "demanda_pico_mw": 5314.79,
-          "oferta_media_mw": 3847.34
+          "oferta_media_mw": 3844.9
         },
         "central": {
           "diferencia_minima_mw": -12.6289,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 66.88,
+          "diferencia_integrada_mwh": 74.43,
           "demanda_pico_mw": 5146.78,
-          "oferta_media_mw": 4334.21
+          "oferta_media_mw": 4331.77
         },
         "favorable": {
           "diferencia_minima_mw": 440.656,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 15048.93,
+          "diferencia_integrada_mwh": 15056.48,
           "demanda_pico_mw": 4536.1,
-          "oferta_media_mw": 4525.76
+          "oferta_media_mw": 4523.32
         }
       },
       "intervalos": [
@@ -9253,37 +9253,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4938.63,
-              "termica_mw": 1122.02,
-              "hidraulica_mw": 3143.16,
+              "demanda_servida_mw": 4893.38,
+              "termica_mw": 1128.52,
+              "hidraulica_mw": 3096.28,
               "renovable_mw": 21.1905,
               "importacion_mw": 0.0,
               "exportacion_mw": 10.905,
-              "generacion_nacional_mw": 4286.3705,
-              "oferta_neta_referencia_mw": 4275.4655,
-              "diferencia_referencia_mw": -663.1645
+              "generacion_nacional_mw": 4245.9905,
+              "oferta_neta_referencia_mw": 4235.0855,
+              "diferencia_referencia_mw": -658.2945
             },
             "central": {
-              "demanda_servida_mw": 4812.31,
-              "termica_mw": 1196.65,
-              "hidraulica_mw": 3598.06,
+              "demanda_servida_mw": 4767.06,
+              "termica_mw": 1203.15,
+              "hidraulica_mw": 3551.19,
               "renovable_mw": 46.9298,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4841.6398,
-              "oferta_neta_referencia_mw": 4841.6398,
-              "diferencia_referencia_mw": 29.3298
+              "generacion_nacional_mw": 4801.2698,
+              "oferta_neta_referencia_mw": 4801.2698,
+              "diferencia_referencia_mw": 34.2098
             },
             "favorable": {
-              "demanda_servida_mw": 4358.52,
-              "termica_mw": 1219.84,
-              "hidraulica_mw": 3652.36,
+              "demanda_servida_mw": 4313.27,
+              "termica_mw": 1226.34,
+              "hidraulica_mw": 3605.49,
               "renovable_mw": 75.0079,
               "importacion_mw": 13.893,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4947.2079,
-              "oferta_neta_referencia_mw": 4961.1009,
-              "diferencia_referencia_mw": 602.5809
+              "generacion_nacional_mw": 4906.8379,
+              "oferta_neta_referencia_mw": 4920.7309,
+              "diferencia_referencia_mw": 607.4609
             }
           },
           "intercambio_estadistico_neto_mw": 0.4311
@@ -9294,37 +9294,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5019.66,
-              "termica_mw": 1147.2,
-              "hidraulica_mw": 3099.49,
+              "demanda_servida_mw": 4970.05,
+              "termica_mw": 1154.56,
+              "hidraulica_mw": 3046.95,
               "renovable_mw": 29.2805,
               "importacion_mw": 0.0,
               "exportacion_mw": 13.706,
-              "generacion_nacional_mw": 4275.9705,
-              "oferta_neta_referencia_mw": 4262.2645,
-              "diferencia_referencia_mw": -757.3955
+              "generacion_nacional_mw": 4230.7905,
+              "oferta_neta_referencia_mw": 4217.0845,
+              "diferencia_referencia_mw": -752.9655
             },
             "central": {
-              "demanda_servida_mw": 4870.8,
-              "termica_mw": 1190.37,
-              "hidraulica_mw": 3652.63,
+              "demanda_servida_mw": 4821.19,
+              "termica_mw": 1197.73,
+              "hidraulica_mw": 3600.1,
               "renovable_mw": 43.0551,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4886.0551,
-              "oferta_neta_referencia_mw": 4886.0551,
-              "diferencia_referencia_mw": 15.2551
+              "generacion_nacional_mw": 4840.8851,
+              "oferta_neta_referencia_mw": 4840.8851,
+              "diferencia_referencia_mw": 19.6951
             },
             "favorable": {
-              "demanda_servida_mw": 4318.51,
-              "termica_mw": 1222.07,
-              "hidraulica_mw": 3756.71,
+              "demanda_servida_mw": 4268.89,
+              "termica_mw": 1229.43,
+              "hidraulica_mw": 3704.18,
               "renovable_mw": 70.3897,
               "importacion_mw": 9.026,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5049.1697,
-              "oferta_neta_referencia_mw": 5058.1957,
-              "diferencia_referencia_mw": 739.6857
+              "generacion_nacional_mw": 5003.9997,
+              "oferta_neta_referencia_mw": 5013.0257,
+              "diferencia_referencia_mw": 744.1357
             }
           },
           "intercambio_estadistico_neto_mw": -1.0024
@@ -9335,37 +9335,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5011.48,
-              "termica_mw": 1172.69,
-              "hidraulica_mw": 3169.65,
+              "demanda_servida_mw": 4974.04,
+              "termica_mw": 1176.8,
+              "hidraulica_mw": 3133.87,
               "renovable_mw": 32.4468,
               "importacion_mw": 0.0,
               "exportacion_mw": 37.35,
-              "generacion_nacional_mw": 4374.7868,
-              "oferta_neta_referencia_mw": 4337.4368,
-              "diferencia_referencia_mw": -674.0432
+              "generacion_nacional_mw": 4343.1168,
+              "oferta_neta_referencia_mw": 4305.7668,
+              "diferencia_referencia_mw": -668.2732
             },
             "central": {
-              "demanda_servida_mw": 4929.77,
-              "termica_mw": 1194.19,
-              "hidraulica_mw": 3694.46,
+              "demanda_servida_mw": 4892.33,
+              "termica_mw": 1198.3,
+              "hidraulica_mw": 3658.68,
               "renovable_mw": 37.7977,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4926.4477,
-              "oferta_neta_referencia_mw": 4926.4477,
-              "diferencia_referencia_mw": -3.3223
+              "generacion_nacional_mw": 4894.7777,
+              "oferta_neta_referencia_mw": 4894.7777,
+              "diferencia_referencia_mw": 2.4477
             },
             "favorable": {
-              "demanda_servida_mw": 4397.25,
-              "termica_mw": 1225.77,
-              "hidraulica_mw": 3747.67,
+              "demanda_servida_mw": 4359.81,
+              "termica_mw": 1229.88,
+              "hidraulica_mw": 3711.89,
               "renovable_mw": 58.1829,
               "importacion_mw": 27.667,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5031.6229,
-              "oferta_neta_referencia_mw": 5059.2899,
-              "diferencia_referencia_mw": 662.0399
+              "generacion_nacional_mw": 4999.9529,
+              "oferta_neta_referencia_mw": 5027.6199,
+              "diferencia_referencia_mw": 667.8099
             }
           },
           "intercambio_estadistico_neto_mw": -2.2263
@@ -10126,23 +10126,23 @@
         "estres": {
           "diferencia_minima_mw": -868.9186,
           "hora_minima": "20:00",
-          "diferencia_integrada_mwh": -15627.39,
+          "diferencia_integrada_mwh": -15621.1,
           "demanda_pico_mw": 5314.79,
-          "oferta_media_mw": 3837.48
+          "oferta_media_mw": 3835.45
         },
         "central": {
           "diferencia_minima_mw": -12.6789,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 74.41,
+          "diferencia_integrada_mwh": 80.7,
           "demanda_pico_mw": 5143.84,
-          "oferta_media_mw": 4332.93
+          "oferta_media_mw": 4330.89
         },
         "favorable": {
           "diferencia_minima_mw": 448.886,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 15321.87,
+          "diferencia_integrada_mwh": 15328.16,
           "demanda_pico_mw": 4521.85,
-          "oferta_media_mw": 4527.53
+          "oferta_media_mw": 4525.49
         }
       },
       "intervalos": [
@@ -11259,37 +11259,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4938.75,
-              "termica_mw": 1120.48,
-              "hidraulica_mw": 3133.73,
+              "demanda_servida_mw": 4901.04,
+              "termica_mw": 1125.9,
+              "hidraulica_mw": 3094.67,
               "renovable_mw": 21.1905,
               "importacion_mw": 0.0,
               "exportacion_mw": 10.905,
-              "generacion_nacional_mw": 4275.4005,
-              "oferta_neta_referencia_mw": 4264.4955,
-              "diferencia_referencia_mw": -674.2545
+              "generacion_nacional_mw": 4241.7605,
+              "oferta_neta_referencia_mw": 4230.8555,
+              "diferencia_referencia_mw": -670.1845
             },
             "central": {
-              "demanda_servida_mw": 4810.09,
-              "termica_mw": 1196.49,
-              "hidraulica_mw": 3597.06,
+              "demanda_servida_mw": 4772.38,
+              "termica_mw": 1201.91,
+              "hidraulica_mw": 3558.0,
               "renovable_mw": 46.9298,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4840.4798,
-              "oferta_neta_referencia_mw": 4840.4798,
-              "diferencia_referencia_mw": 30.3898
+              "generacion_nacional_mw": 4806.8398,
+              "oferta_neta_referencia_mw": 4806.8398,
+              "diferencia_referencia_mw": 34.4598
             },
             "favorable": {
-              "demanda_servida_mw": 4347.9,
-              "termica_mw": 1220.12,
-              "hidraulica_mw": 3652.36,
+              "demanda_servida_mw": 4310.19,
+              "termica_mw": 1225.53,
+              "hidraulica_mw": 3613.3,
               "renovable_mw": 75.0079,
               "importacion_mw": 13.893,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4947.4879,
-              "oferta_neta_referencia_mw": 4961.3809,
-              "diferencia_referencia_mw": 613.4809
+              "generacion_nacional_mw": 4913.8379,
+              "oferta_neta_referencia_mw": 4927.7309,
+              "diferencia_referencia_mw": 617.5409
             }
           },
           "intercambio_estadistico_neto_mw": 0.4311
@@ -11300,37 +11300,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5019.66,
-              "termica_mw": 1146.36,
-              "hidraulica_mw": 3087.31,
+              "demanda_servida_mw": 4978.32,
+              "termica_mw": 1152.49,
+              "hidraulica_mw": 3043.54,
               "renovable_mw": 29.2805,
               "importacion_mw": 0.0,
               "exportacion_mw": 13.706,
-              "generacion_nacional_mw": 4262.9505,
-              "oferta_neta_referencia_mw": 4249.2445,
-              "diferencia_referencia_mw": -770.4155
+              "generacion_nacional_mw": 4225.3105,
+              "oferta_neta_referencia_mw": 4211.6045,
+              "diferencia_referencia_mw": -766.7155
             },
             "central": {
-              "demanda_servida_mw": 4868.04,
-              "termica_mw": 1190.33,
-              "hidraulica_mw": 3650.71,
+              "demanda_servida_mw": 4826.7,
+              "termica_mw": 1196.46,
+              "hidraulica_mw": 3606.93,
               "renovable_mw": 43.0551,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4884.0951,
-              "oferta_neta_referencia_mw": 4884.0951,
-              "diferencia_referencia_mw": 16.0551
+              "generacion_nacional_mw": 4846.4451,
+              "oferta_neta_referencia_mw": 4846.4451,
+              "diferencia_referencia_mw": 19.7451
             },
             "favorable": {
-              "demanda_servida_mw": 4305.52,
-              "termica_mw": 1222.62,
-              "hidraulica_mw": 3756.71,
+              "demanda_servida_mw": 4264.18,
+              "termica_mw": 1228.75,
+              "hidraulica_mw": 3712.93,
               "renovable_mw": 70.3897,
               "importacion_mw": 9.026,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5049.7197,
-              "oferta_neta_referencia_mw": 5058.7457,
-              "diferencia_referencia_mw": 753.2257
+              "generacion_nacional_mw": 5012.0697,
+              "oferta_neta_referencia_mw": 5021.0957,
+              "diferencia_referencia_mw": 756.9157
             }
           },
           "intercambio_estadistico_neto_mw": -1.0024
@@ -11341,37 +11341,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5011.57,
-              "termica_mw": 1171.71,
-              "hidraulica_mw": 3159.82,
+              "demanda_servida_mw": 4980.37,
+              "termica_mw": 1175.13,
+              "hidraulica_mw": 3130.01,
               "renovable_mw": 32.4468,
               "importacion_mw": 0.0,
               "exportacion_mw": 37.35,
-              "generacion_nacional_mw": 4363.9768,
-              "oferta_neta_referencia_mw": 4326.6268,
-              "diferencia_referencia_mw": -684.9432
+              "generacion_nacional_mw": 4337.5868,
+              "oferta_neta_referencia_mw": 4300.2368,
+              "diferencia_referencia_mw": -680.1332
             },
             "central": {
-              "demanda_servida_mw": 4928.35,
-              "termica_mw": 1193.6,
-              "hidraulica_mw": 3694.36,
+              "demanda_servida_mw": 4897.15,
+              "termica_mw": 1197.03,
+              "hidraulica_mw": 3664.54,
               "renovable_mw": 37.7977,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4925.7577,
-              "oferta_neta_referencia_mw": 4925.7577,
-              "diferencia_referencia_mw": -2.5923
+              "generacion_nacional_mw": 4899.3677,
+              "oferta_neta_referencia_mw": 4899.3677,
+              "diferencia_referencia_mw": 2.2177
             },
             "favorable": {
-              "demanda_servida_mw": 4385.97,
-              "termica_mw": 1225.77,
-              "hidraulica_mw": 3748.55,
+              "demanda_servida_mw": 4354.76,
+              "termica_mw": 1229.2,
+              "hidraulica_mw": 3718.74,
               "renovable_mw": 58.1829,
               "importacion_mw": 27.667,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5032.5029,
-              "oferta_neta_referencia_mw": 5060.1699,
-              "diferencia_referencia_mw": 674.1999
+              "generacion_nacional_mw": 5006.1229,
+              "oferta_neta_referencia_mw": 5033.7899,
+              "diferencia_referencia_mw": 679.0299
             }
           },
           "intercambio_estadistico_neto_mw": -2.2263
@@ -12132,23 +12132,23 @@
         "estres": {
           "diferencia_minima_mw": -879.9286,
           "hora_minima": "20:00",
-          "diferencia_integrada_mwh": -15818.49,
+          "diferencia_integrada_mwh": -15813.09,
           "demanda_pico_mw": 5314.79,
-          "oferta_media_mw": 3830.44
+          "oferta_media_mw": 3828.7
         },
         "central": {
           "diferencia_minima_mw": -12.7289,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 79.76,
+          "diferencia_integrada_mwh": 85.15,
           "demanda_pico_mw": 5141.74,
-          "oferta_media_mw": 4332.01
+          "oferta_media_mw": 4330.27
         },
         "favorable": {
           "diferencia_minima_mw": 454.766,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 15516.88,
+          "diferencia_integrada_mwh": 15522.27,
           "demanda_pico_mw": 4511.68,
-          "oferta_media_mw": 4528.79
+          "oferta_media_mw": 4527.05
         }
       },
       "intervalos": [
@@ -13265,37 +13265,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4938.84,
-              "termica_mw": 1119.39,
-              "hidraulica_mw": 3126.99,
+              "demanda_servida_mw": 4906.51,
+              "termica_mw": 1124.03,
+              "hidraulica_mw": 3093.51,
               "renovable_mw": 21.1905,
               "importacion_mw": 0.0,
               "exportacion_mw": 10.905,
-              "generacion_nacional_mw": 4267.5705,
-              "oferta_neta_referencia_mw": 4256.6655,
-              "diferencia_referencia_mw": -682.1745
+              "generacion_nacional_mw": 4238.7305,
+              "oferta_neta_referencia_mw": 4227.8255,
+              "diferencia_referencia_mw": -678.6845
             },
             "central": {
-              "demanda_servida_mw": 4808.5,
-              "termica_mw": 1196.38,
-              "hidraulica_mw": 3596.34,
+              "demanda_servida_mw": 4776.18,
+              "termica_mw": 1201.03,
+              "hidraulica_mw": 3562.86,
               "renovable_mw": 46.9298,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4839.6498,
-              "oferta_neta_referencia_mw": 4839.6498,
-              "diferencia_referencia_mw": 31.1498
+              "generacion_nacional_mw": 4810.8198,
+              "oferta_neta_referencia_mw": 4810.8198,
+              "diferencia_referencia_mw": 34.6398
             },
             "favorable": {
-              "demanda_servida_mw": 4340.31,
-              "termica_mw": 1220.31,
-              "hidraulica_mw": 3652.36,
+              "demanda_servida_mw": 4307.98,
+              "termica_mw": 1224.96,
+              "hidraulica_mw": 3618.88,
               "renovable_mw": 75.0079,
               "importacion_mw": 13.893,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4947.6779,
-              "oferta_neta_referencia_mw": 4961.5709,
-              "diferencia_referencia_mw": 621.2609
+              "generacion_nacional_mw": 4918.8479,
+              "oferta_neta_referencia_mw": 4932.7409,
+              "diferencia_referencia_mw": 624.7609
             }
           },
           "intercambio_estadistico_neto_mw": 0.4311
@@ -13306,37 +13306,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5019.66,
-              "termica_mw": 1145.76,
-              "hidraulica_mw": 3078.62,
+              "demanda_servida_mw": 4984.22,
+              "termica_mw": 1151.01,
+              "hidraulica_mw": 3041.1,
               "renovable_mw": 29.2805,
               "importacion_mw": 0.0,
               "exportacion_mw": 13.706,
-              "generacion_nacional_mw": 4253.6605,
-              "oferta_neta_referencia_mw": 4239.9545,
-              "diferencia_referencia_mw": -779.7055
+              "generacion_nacional_mw": 4221.3905,
+              "oferta_neta_referencia_mw": 4207.6845,
+              "diferencia_referencia_mw": -776.5355
             },
             "central": {
-              "demanda_servida_mw": 4866.07,
-              "termica_mw": 1190.3,
-              "hidraulica_mw": 3649.33,
+              "demanda_servida_mw": 4830.64,
+              "termica_mw": 1195.56,
+              "hidraulica_mw": 3611.81,
               "renovable_mw": 43.0551,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4882.6851,
-              "oferta_neta_referencia_mw": 4882.6851,
-              "diferencia_referencia_mw": 16.6151
+              "generacion_nacional_mw": 4850.4251,
+              "oferta_neta_referencia_mw": 4850.4251,
+              "diferencia_referencia_mw": 19.7851
             },
             "favorable": {
-              "demanda_servida_mw": 4296.25,
-              "termica_mw": 1223.01,
-              "hidraulica_mw": 3756.71,
+              "demanda_servida_mw": 4260.81,
+              "termica_mw": 1228.26,
+              "hidraulica_mw": 3719.19,
               "renovable_mw": 70.3897,
               "importacion_mw": 9.026,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5050.1097,
-              "oferta_neta_referencia_mw": 5059.1357,
-              "diferencia_referencia_mw": 762.8857
+              "generacion_nacional_mw": 5017.8397,
+              "oferta_neta_referencia_mw": 5026.8657,
+              "diferencia_referencia_mw": 766.0557
             }
           },
           "intercambio_estadistico_neto_mw": -1.0024
@@ -13347,37 +13347,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5011.63,
-              "termica_mw": 1171.0,
-              "hidraulica_mw": 3152.8,
+              "demanda_servida_mw": 4984.89,
+              "termica_mw": 1173.94,
+              "hidraulica_mw": 3127.25,
               "renovable_mw": 32.4468,
               "importacion_mw": 0.0,
               "exportacion_mw": 37.35,
-              "generacion_nacional_mw": 4356.2468,
-              "oferta_neta_referencia_mw": 4318.8968,
-              "diferencia_referencia_mw": -692.7332
+              "generacion_nacional_mw": 4333.6368,
+              "oferta_neta_referencia_mw": 4296.2868,
+              "diferencia_referencia_mw": -688.6032
             },
             "central": {
-              "demanda_servida_mw": 4927.33,
-              "termica_mw": 1193.19,
-              "hidraulica_mw": 3694.28,
+              "demanda_servida_mw": 4900.59,
+              "termica_mw": 1196.12,
+              "hidraulica_mw": 3668.73,
               "renovable_mw": 37.7977,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4925.2677,
-              "oferta_neta_referencia_mw": 4925.2677,
-              "diferencia_referencia_mw": -2.0623
+              "generacion_nacional_mw": 4902.6477,
+              "oferta_neta_referencia_mw": 4902.6477,
+              "diferencia_referencia_mw": 2.0577
             },
             "favorable": {
-              "demanda_servida_mw": 4377.9,
-              "termica_mw": 1225.77,
-              "hidraulica_mw": 3749.18,
+              "demanda_servida_mw": 4351.16,
+              "termica_mw": 1228.71,
+              "hidraulica_mw": 3723.62,
               "renovable_mw": 58.1829,
               "importacion_mw": 27.667,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5033.1329,
-              "oferta_neta_referencia_mw": 5060.7999,
-              "diferencia_referencia_mw": 682.8999
+              "generacion_nacional_mw": 5010.5129,
+              "oferta_neta_referencia_mw": 5038.1799,
+              "diferencia_referencia_mw": 687.0199
             }
           },
           "intercambio_estadistico_neto_mw": -2.2263
@@ -14138,23 +14138,23 @@
         "estres": {
           "diferencia_minima_mw": -888.1886,
           "hora_minima": "20:00",
-          "diferencia_integrada_mwh": -15961.82,
+          "diferencia_integrada_mwh": -15957.1,
           "demanda_pico_mw": 5314.79,
-          "oferta_media_mw": 3825.16
+          "oferta_media_mw": 3823.64
         },
         "central": {
           "diferencia_minima_mw": -12.7489,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 83.75,
+          "diferencia_integrada_mwh": 88.46,
           "demanda_pico_mw": 5140.17,
-          "oferta_media_mw": 4331.32
+          "oferta_media_mw": 4329.8
         },
         "favorable": {
           "diferencia_minima_mw": 459.166,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 15663.09,
+          "diferencia_integrada_mwh": 15667.81,
           "demanda_pico_mw": 4504.04,
-          "oferta_media_mw": 4529.74
+          "oferta_media_mw": 4528.21
         }
       },
       "intervalos": [
@@ -15271,37 +15271,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4938.9,
-              "termica_mw": 1118.57,
-              "hidraulica_mw": 3121.94,
+              "demanda_servida_mw": 4910.62,
+              "termica_mw": 1122.63,
+              "hidraulica_mw": 3092.65,
               "renovable_mw": 21.1905,
               "importacion_mw": 0.0,
               "exportacion_mw": 10.905,
-              "generacion_nacional_mw": 4261.7005,
-              "oferta_neta_referencia_mw": 4250.7955,
-              "diferencia_referencia_mw": -688.1045
+              "generacion_nacional_mw": 4236.4705,
+              "oferta_neta_referencia_mw": 4225.5655,
+              "diferencia_referencia_mw": -685.0545
             },
             "central": {
-              "demanda_servida_mw": 4807.31,
-              "termica_mw": 1196.3,
-              "hidraulica_mw": 3595.8,
+              "demanda_servida_mw": 4779.03,
+              "termica_mw": 1200.36,
+              "hidraulica_mw": 3566.5,
               "renovable_mw": 46.9298,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4839.0298,
-              "oferta_neta_referencia_mw": 4839.0298,
-              "diferencia_referencia_mw": 31.7198
+              "generacion_nacional_mw": 4813.7898,
+              "oferta_neta_referencia_mw": 4813.7898,
+              "diferencia_referencia_mw": 34.7598
             },
             "favorable": {
-              "demanda_servida_mw": 4334.61,
-              "termica_mw": 1220.46,
-              "hidraulica_mw": 3652.36,
+              "demanda_servida_mw": 4306.33,
+              "termica_mw": 1224.52,
+              "hidraulica_mw": 3623.06,
               "renovable_mw": 75.0079,
               "importacion_mw": 13.893,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4947.8279,
-              "oferta_neta_referencia_mw": 4961.7209,
-              "diferencia_referencia_mw": 627.1109
+              "generacion_nacional_mw": 4922.5879,
+              "oferta_neta_referencia_mw": 4936.4809,
+              "diferencia_referencia_mw": 630.1509
             }
           },
           "intercambio_estadistico_neto_mw": 0.4311
@@ -15312,37 +15312,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5019.66,
-              "termica_mw": 1145.31,
-              "hidraulica_mw": 3072.1,
+              "demanda_servida_mw": 4988.65,
+              "termica_mw": 1149.91,
+              "hidraulica_mw": 3039.27,
               "renovable_mw": 29.2805,
               "importacion_mw": 0.0,
               "exportacion_mw": 13.706,
-              "generacion_nacional_mw": 4246.6905,
-              "oferta_neta_referencia_mw": 4232.9845,
-              "diferencia_referencia_mw": -786.6755
+              "generacion_nacional_mw": 4218.4605,
+              "oferta_neta_referencia_mw": 4204.7545,
+              "diferencia_referencia_mw": -783.8955
             },
             "central": {
-              "demanda_servida_mw": 4864.6,
-              "termica_mw": 1190.28,
-              "hidraulica_mw": 3648.3,
+              "demanda_servida_mw": 4833.59,
+              "termica_mw": 1194.88,
+              "hidraulica_mw": 3615.46,
               "renovable_mw": 43.0551,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4881.6351,
-              "oferta_neta_referencia_mw": 4881.6351,
-              "diferencia_referencia_mw": 17.0351
+              "generacion_nacional_mw": 4853.3951,
+              "oferta_neta_referencia_mw": 4853.3951,
+              "diferencia_referencia_mw": 19.8051
             },
             "favorable": {
-              "demanda_servida_mw": 4289.29,
-              "termica_mw": 1223.3,
-              "hidraulica_mw": 3756.71,
+              "demanda_servida_mw": 4258.28,
+              "termica_mw": 1227.9,
+              "hidraulica_mw": 3723.88,
               "renovable_mw": 70.3897,
               "importacion_mw": 9.026,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5050.3997,
-              "oferta_neta_referencia_mw": 5059.4257,
-              "diferencia_referencia_mw": 770.1357
+              "generacion_nacional_mw": 5022.1697,
+              "oferta_neta_referencia_mw": 5031.1957,
+              "diferencia_referencia_mw": 772.9157
             }
           },
           "intercambio_estadistico_neto_mw": -1.0024
@@ -15353,37 +15353,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5011.68,
-              "termica_mw": 1170.48,
-              "hidraulica_mw": 3147.54,
+              "demanda_servida_mw": 4988.28,
+              "termica_mw": 1173.05,
+              "hidraulica_mw": 3125.18,
               "renovable_mw": 32.4468,
               "importacion_mw": 0.0,
               "exportacion_mw": 37.35,
-              "generacion_nacional_mw": 4350.4668,
-              "oferta_neta_referencia_mw": 4313.1168,
-              "diferencia_referencia_mw": -698.5632
+              "generacion_nacional_mw": 4330.6768,
+              "oferta_neta_referencia_mw": 4293.3268,
+              "diferencia_referencia_mw": -694.9532
             },
             "central": {
-              "demanda_servida_mw": 4926.57,
-              "termica_mw": 1192.87,
-              "hidraulica_mw": 3694.23,
+              "demanda_servida_mw": 4903.17,
+              "termica_mw": 1195.44,
+              "hidraulica_mw": 3671.86,
               "renovable_mw": 37.7977,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4924.8977,
-              "oferta_neta_referencia_mw": 4924.8977,
-              "diferencia_referencia_mw": -1.6723
+              "generacion_nacional_mw": 4905.0977,
+              "oferta_neta_referencia_mw": 4905.0977,
+              "diferencia_referencia_mw": 1.9277
             },
             "favorable": {
-              "demanda_servida_mw": 4371.86,
-              "termica_mw": 1225.77,
-              "hidraulica_mw": 3749.65,
+              "demanda_servida_mw": 4348.46,
+              "termica_mw": 1228.34,
+              "hidraulica_mw": 3727.29,
               "renovable_mw": 58.1829,
               "importacion_mw": 27.667,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5033.6029,
-              "oferta_neta_referencia_mw": 5061.2699,
-              "diferencia_referencia_mw": 689.4099
+              "generacion_nacional_mw": 5013.8129,
+              "oferta_neta_referencia_mw": 5041.4799,
+              "diferencia_referencia_mw": 693.0199
             }
           },
           "intercambio_estadistico_neto_mw": -2.2263
@@ -16144,23 +16144,23 @@
         "estres": {
           "diferencia_minima_mw": -894.5986,
           "hora_minima": "20:00",
-          "diferencia_integrada_mwh": -16073.23,
+          "diferencia_integrada_mwh": -16069.04,
           "demanda_pico_mw": 5314.79,
-          "oferta_media_mw": 3821.06
+          "oferta_media_mw": 3819.7
         },
         "central": {
           "diferencia_minima_mw": -12.7789,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 86.9,
+          "diferencia_integrada_mwh": 91.09,
           "demanda_pico_mw": 5138.94,
-          "oferta_media_mw": 4330.79
+          "oferta_media_mw": 4329.43
         },
         "favorable": {
           "diferencia_minima_mw": 462.606,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 15776.85,
+          "diferencia_integrada_mwh": 15781.04,
           "demanda_pico_mw": 4498.11,
-          "oferta_media_mw": 4530.47
+          "oferta_media_mw": 4529.12
         }
       },
       "intervalos": [
@@ -17277,37 +17277,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4938.95,
-              "termica_mw": 1117.93,
-              "hidraulica_mw": 3118.01,
+              "demanda_servida_mw": 4913.81,
+              "termica_mw": 1121.54,
+              "hidraulica_mw": 3091.97,
               "renovable_mw": 21.1905,
               "importacion_mw": 0.0,
               "exportacion_mw": 10.905,
-              "generacion_nacional_mw": 4257.1305,
-              "oferta_neta_referencia_mw": 4246.2255,
-              "diferencia_referencia_mw": -692.7245
+              "generacion_nacional_mw": 4234.7005,
+              "oferta_neta_referencia_mw": 4223.7955,
+              "diferencia_referencia_mw": -690.0145
             },
             "central": {
-              "demanda_servida_mw": 4806.39,
-              "termica_mw": 1196.24,
-              "hidraulica_mw": 3595.38,
+              "demanda_servida_mw": 4781.25,
+              "termica_mw": 1199.85,
+              "hidraulica_mw": 3569.34,
               "renovable_mw": 46.9298,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4838.5498,
-              "oferta_neta_referencia_mw": 4838.5498,
-              "diferencia_referencia_mw": 32.1598
+              "generacion_nacional_mw": 4816.1198,
+              "oferta_neta_referencia_mw": 4816.1198,
+              "diferencia_referencia_mw": 34.8698
             },
             "favorable": {
-              "demanda_servida_mw": 4330.19,
-              "termica_mw": 1220.58,
-              "hidraulica_mw": 3652.36,
+              "demanda_servida_mw": 4305.05,
+              "termica_mw": 1224.19,
+              "hidraulica_mw": 3626.32,
               "renovable_mw": 75.0079,
               "importacion_mw": 13.893,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4947.9479,
-              "oferta_neta_referencia_mw": 4961.8409,
-              "diferencia_referencia_mw": 631.6509
+              "generacion_nacional_mw": 4925.5179,
+              "oferta_neta_referencia_mw": 4939.4109,
+              "diferencia_referencia_mw": 634.3609
             }
           },
           "intercambio_estadistico_neto_mw": 0.4311
@@ -17318,37 +17318,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5019.66,
-              "termica_mw": 1144.96,
-              "hidraulica_mw": 3067.03,
+              "demanda_servida_mw": 4992.1,
+              "termica_mw": 1149.05,
+              "hidraulica_mw": 3037.84,
               "renovable_mw": 29.2805,
               "importacion_mw": 0.0,
               "exportacion_mw": 13.706,
-              "generacion_nacional_mw": 4241.2705,
-              "oferta_neta_referencia_mw": 4227.5645,
-              "diferencia_referencia_mw": -792.0955
+              "generacion_nacional_mw": 4216.1705,
+              "oferta_neta_referencia_mw": 4202.4645,
+              "diferencia_referencia_mw": -789.6355
             },
             "central": {
-              "demanda_servida_mw": 4863.45,
-              "termica_mw": 1190.27,
-              "hidraulica_mw": 3647.49,
+              "demanda_servida_mw": 4835.89,
+              "termica_mw": 1194.35,
+              "hidraulica_mw": 3618.31,
               "renovable_mw": 43.0551,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4880.8151,
-              "oferta_neta_referencia_mw": 4880.8151,
-              "diferencia_referencia_mw": 17.3651
+              "generacion_nacional_mw": 4855.7151,
+              "oferta_neta_referencia_mw": 4855.7151,
+              "diferencia_referencia_mw": 19.8251
             },
             "favorable": {
-              "demanda_servida_mw": 4283.88,
-              "termica_mw": 1223.53,
-              "hidraulica_mw": 3756.71,
+              "demanda_servida_mw": 4256.32,
+              "termica_mw": 1227.61,
+              "hidraulica_mw": 3727.53,
               "renovable_mw": 70.3897,
               "importacion_mw": 9.026,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5050.6297,
-              "oferta_neta_referencia_mw": 5059.6557,
-              "diferencia_referencia_mw": 775.7757
+              "generacion_nacional_mw": 5025.5297,
+              "oferta_neta_referencia_mw": 5034.5557,
+              "diferencia_referencia_mw": 778.2357
             }
           },
           "intercambio_estadistico_neto_mw": -1.0024
@@ -17359,37 +17359,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5011.72,
-              "termica_mw": 1170.07,
-              "hidraulica_mw": 3143.45,
+              "demanda_servida_mw": 4990.92,
+              "termica_mw": 1172.35,
+              "hidraulica_mw": 3123.57,
               "renovable_mw": 32.4468,
               "importacion_mw": 0.0,
               "exportacion_mw": 37.35,
-              "generacion_nacional_mw": 4345.9668,
-              "oferta_neta_referencia_mw": 4308.6168,
-              "diferencia_referencia_mw": -703.1032
+              "generacion_nacional_mw": 4328.3668,
+              "oferta_neta_referencia_mw": 4291.0168,
+              "diferencia_referencia_mw": -699.9032
             },
             "central": {
-              "demanda_servida_mw": 4925.97,
-              "termica_mw": 1192.63,
-              "hidraulica_mw": 3694.18,
+              "demanda_servida_mw": 4905.17,
+              "termica_mw": 1194.91,
+              "hidraulica_mw": 3674.3,
               "renovable_mw": 37.7977,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4924.6077,
-              "oferta_neta_referencia_mw": 4924.6077,
-              "diferencia_referencia_mw": -1.3623
+              "generacion_nacional_mw": 4907.0077,
+              "oferta_neta_referencia_mw": 4907.0077,
+              "diferencia_referencia_mw": 1.8377
             },
             "favorable": {
-              "demanda_servida_mw": 4367.15,
-              "termica_mw": 1225.77,
-              "hidraulica_mw": 3750.02,
+              "demanda_servida_mw": 4346.35,
+              "termica_mw": 1228.05,
+              "hidraulica_mw": 3730.14,
               "renovable_mw": 58.1829,
               "importacion_mw": 27.667,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5033.9729,
-              "oferta_neta_referencia_mw": 5061.6399,
-              "diferencia_referencia_mw": 694.4899
+              "generacion_nacional_mw": 5016.3729,
+              "oferta_neta_referencia_mw": 5044.0399,
+              "diferencia_referencia_mw": 697.6899
             }
           },
           "intercambio_estadistico_neto_mw": -2.2263
@@ -18150,23 +18150,23 @@
         "estres": {
           "diferencia_minima_mw": -697.3391,
           "hora_minima": "23:30",
-          "diferencia_integrada_mwh": -4663.35,
+          "diferencia_integrada_mwh": -4659.57,
           "demanda_pico_mw": 4779.34,
-          "oferta_media_mw": 3842.73
+          "oferta_media_mw": 3841.51
         },
         "central": {
           "diferencia_minima_mw": -12.2192,
           "hora_minima": "18:00",
-          "diferencia_integrada_mwh": -53.88,
+          "diferencia_integrada_mwh": -50.11,
           "demanda_pico_mw": 4696.66,
-          "oferta_media_mw": 3956.97
+          "oferta_media_mw": 3955.75
         },
         "favorable": {
-          "diferencia_minima_mw": 39.1549,
+          "diferencia_minima_mw": 41.5949,
           "hora_minima": "13:30",
-          "diferencia_integrada_mwh": 4560.11,
+          "diferencia_integrada_mwh": 4563.89,
           "demanda_pico_mw": 4627.66,
-          "oferta_media_mw": 4070.07
+          "oferta_media_mw": 4068.85
         }
       },
       "intervalos": [
@@ -19283,37 +19283,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4269.45,
-              "termica_mw": 1205.56,
-              "hidraulica_mw": 2985.95,
+              "demanda_servida_mw": 4246.82,
+              "termica_mw": 1208.8,
+              "hidraulica_mw": 2962.52,
               "renovable_mw": 38.0726,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4229.5826,
-              "oferta_neta_referencia_mw": 4229.5826,
-              "diferencia_referencia_mw": -39.8674
+              "generacion_nacional_mw": 4209.3926,
+              "oferta_neta_referencia_mw": 4209.3926,
+              "diferencia_referencia_mw": -37.4274
             },
             "central": {
-              "demanda_servida_mw": 4266.48,
-              "termica_mw": 1206.41,
-              "hidraulica_mw": 2991.82,
+              "demanda_servida_mw": 4243.86,
+              "termica_mw": 1209.66,
+              "hidraulica_mw": 2968.38,
               "renovable_mw": 57.1772,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4255.4072,
-              "oferta_neta_referencia_mw": 4255.4072,
-              "diferencia_referencia_mw": -11.0728
+              "generacion_nacional_mw": 4235.2172,
+              "oferta_neta_referencia_mw": 4235.2172,
+              "diferencia_referencia_mw": -8.6428
             },
             "favorable": {
-              "demanda_servida_mw": 4263.53,
-              "termica_mw": 1207.27,
-              "hidraulica_mw": 2997.69,
+              "demanda_servida_mw": 4240.9,
+              "termica_mw": 1210.52,
+              "hidraulica_mw": 2974.25,
               "renovable_mw": 76.2819,
               "importacion_mw": 21.443,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4281.2419,
-              "oferta_neta_referencia_mw": 4302.6849,
-              "diferencia_referencia_mw": 39.1549
+              "generacion_nacional_mw": 4261.0519,
+              "oferta_neta_referencia_mw": 4282.4949,
+              "diferencia_referencia_mw": 41.5949
             }
           },
           "intercambio_estadistico_neto_mw": 10.7215
@@ -19324,37 +19324,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4313.7,
-              "termica_mw": 1201.98,
-              "hidraulica_mw": 3011.82,
+              "demanda_servida_mw": 4288.89,
+              "termica_mw": 1205.66,
+              "hidraulica_mw": 2985.56,
               "renovable_mw": 45.5511,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4259.3511,
-              "oferta_neta_referencia_mw": 4259.3511,
-              "diferencia_referencia_mw": -54.3489
+              "generacion_nacional_mw": 4236.7711,
+              "oferta_neta_referencia_mw": 4236.7711,
+              "diferencia_referencia_mw": -52.1189
             },
             "central": {
-              "demanda_servida_mw": 4291.27,
-              "termica_mw": 1203.59,
-              "hidraulica_mw": 3021.8,
+              "demanda_servida_mw": 4266.46,
+              "termica_mw": 1207.27,
+              "hidraulica_mw": 2995.53,
               "renovable_mw": 61.3032,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4286.6932,
-              "oferta_neta_referencia_mw": 4286.6932,
-              "diferencia_referencia_mw": -4.5768
+              "generacion_nacional_mw": 4264.1032,
+              "oferta_neta_referencia_mw": 4264.1032,
+              "diferencia_referencia_mw": -2.3568
             },
             "favorable": {
-              "demanda_servida_mw": 4268.84,
-              "termica_mw": 1205.2,
-              "hidraulica_mw": 3031.77,
+              "demanda_servida_mw": 4244.03,
+              "termica_mw": 1208.87,
+              "hidraulica_mw": 3005.51,
               "renovable_mw": 77.0554,
               "importacion_mw": 8.67,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4314.0254,
-              "oferta_neta_referencia_mw": 4322.6954,
-              "diferencia_referencia_mw": 53.8554
+              "generacion_nacional_mw": 4291.4354,
+              "oferta_neta_referencia_mw": 4300.1054,
+              "diferencia_referencia_mw": 56.0754
             }
           },
           "intercambio_estadistico_neto_mw": 4.335
@@ -19365,37 +19365,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4310.98,
-              "termica_mw": 1186.82,
-              "hidraulica_mw": 3013.43,
+              "demanda_servida_mw": 4292.26,
+              "termica_mw": 1188.88,
+              "hidraulica_mw": 2995.54,
               "renovable_mw": 45.7551,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4246.0051,
-              "oferta_neta_referencia_mw": 4246.0051,
-              "diferencia_referencia_mw": -64.9749
+              "generacion_nacional_mw": 4230.1751,
+              "oferta_neta_referencia_mw": 4230.1751,
+              "diferencia_referencia_mw": -62.0849
             },
             "central": {
-              "demanda_servida_mw": 4279.36,
-              "termica_mw": 1195.14,
-              "hidraulica_mw": 3026.26,
+              "demanda_servida_mw": 4260.64,
+              "termica_mw": 1197.2,
+              "hidraulica_mw": 3008.37,
               "renovable_mw": 56.7636,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4278.1636,
-              "oferta_neta_referencia_mw": 4278.1636,
-              "diferencia_referencia_mw": -1.1964
+              "generacion_nacional_mw": 4262.3336,
+              "oferta_neta_referencia_mw": 4262.3336,
+              "diferencia_referencia_mw": 1.6936
             },
             "favorable": {
-              "demanda_servida_mw": 4247.76,
-              "termica_mw": 1203.47,
-              "hidraulica_mw": 3039.08,
+              "demanda_servida_mw": 4229.04,
+              "termica_mw": 1205.53,
+              "hidraulica_mw": 3021.19,
               "renovable_mw": 67.7721,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4310.3221,
-              "oferta_neta_referencia_mw": 4310.3221,
-              "diferencia_referencia_mw": 62.5621
+              "generacion_nacional_mw": 4294.4921,
+              "oferta_neta_referencia_mw": 4294.4921,
+              "diferencia_referencia_mw": 65.4521
             }
           },
           "intercambio_estadistico_neto_mw": 0.0
@@ -20156,23 +20156,23 @@
         "estres": {
           "diferencia_minima_mw": -484.124,
           "hora_minima": "08:30",
-          "diferencia_integrada_mwh": -5926.41,
+          "diferencia_integrada_mwh": -5922.99,
           "demanda_pico_mw": 4720.74,
-          "oferta_media_mw": 3648.05
+          "oferta_media_mw": 3646.94
         },
         "central": {
           "diferencia_minima_mw": -19.7329,
           "hora_minima": "16:00",
-          "diferencia_integrada_mwh": -65.82,
+          "diferencia_integrada_mwh": -62.39,
           "demanda_pico_mw": 4694.13,
-          "oferta_media_mw": 3836.42
+          "oferta_media_mw": 3835.31
         },
         "favorable": {
           "diferencia_minima_mw": -0.359,
           "hora_minima": "23:30",
-          "diferencia_integrada_mwh": 5833.31,
+          "diferencia_integrada_mwh": 5836.74,
           "demanda_pico_mw": 4667.51,
-          "oferta_media_mw": 4026.41
+          "oferta_media_mw": 4025.3
         }
       },
       "intervalos": [
@@ -21289,37 +21289,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4110.19,
-              "termica_mw": 1089.01,
-              "hidraulica_mw": 2623.26,
+              "demanda_servida_mw": 4089.62,
+              "termica_mw": 1091.96,
+              "hidraulica_mw": 2601.95,
               "renovable_mw": 60.9542,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 3773.2242,
-              "oferta_neta_referencia_mw": 3773.2242,
-              "diferencia_referencia_mw": -336.9658
+              "generacion_nacional_mw": 3754.8642,
+              "oferta_neta_referencia_mw": 3754.8642,
+              "diferencia_referencia_mw": -334.7558
             },
             "central": {
-              "demanda_servida_mw": 4008.11,
-              "termica_mw": 1150.15,
-              "hidraulica_mw": 2779.34,
+              "demanda_servida_mw": 3987.54,
+              "termica_mw": 1153.1,
+              "hidraulica_mw": 2758.04,
               "renovable_mw": 66.135,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 3995.625,
-              "oferta_neta_referencia_mw": 3995.625,
-              "diferencia_referencia_mw": -12.485
+              "generacion_nacional_mw": 3977.275,
+              "oferta_neta_referencia_mw": 3977.275,
+              "diferencia_referencia_mw": -10.265
             },
             "favorable": {
-              "demanda_servida_mw": 3906.02,
-              "termica_mw": 1211.29,
-              "hidraulica_mw": 2935.43,
+              "demanda_servida_mw": 3885.45,
+              "termica_mw": 1214.24,
+              "hidraulica_mw": 2914.12,
               "renovable_mw": 71.3157,
               "importacion_mw": 25.308,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4218.0357,
-              "oferta_neta_referencia_mw": 4243.3437,
-              "diferencia_referencia_mw": 337.3237
+              "generacion_nacional_mw": 4199.6757,
+              "oferta_neta_referencia_mw": 4224.9837,
+              "diferencia_referencia_mw": 339.5337
             }
           },
           "intercambio_estadistico_neto_mw": 12.654
@@ -21330,37 +21330,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4076.94,
-              "termica_mw": 1100.79,
-              "hidraulica_mw": 2650.04,
+              "demanda_servida_mw": 4054.39,
+              "termica_mw": 1104.13,
+              "hidraulica_mw": 2626.16,
               "renovable_mw": 58.4206,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 3809.2506,
-              "oferta_neta_referencia_mw": 3809.2506,
-              "diferencia_referencia_mw": -267.6894
+              "generacion_nacional_mw": 3788.7106,
+              "oferta_neta_referencia_mw": 3788.7106,
+              "diferencia_referencia_mw": -265.6794
             },
             "central": {
-              "demanda_servida_mw": 3999.8,
-              "termica_mw": 1157.22,
-              "hidraulica_mw": 2773.62,
+              "demanda_servida_mw": 3977.25,
+              "termica_mw": 1160.57,
+              "hidraulica_mw": 2749.75,
               "renovable_mw": 59.6869,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 3990.5269,
-              "oferta_neta_referencia_mw": 3990.5269,
-              "diferencia_referencia_mw": -9.2731
+              "generacion_nacional_mw": 3970.0069,
+              "oferta_neta_referencia_mw": 3970.0069,
+              "diferencia_referencia_mw": -7.2431
             },
             "favorable": {
-              "demanda_servida_mw": 3922.67,
-              "termica_mw": 1213.67,
-              "hidraulica_mw": 2897.2,
+              "demanda_servida_mw": 3900.12,
+              "termica_mw": 1217.01,
+              "hidraulica_mw": 2873.32,
               "renovable_mw": 60.9531,
               "importacion_mw": 18.4,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4171.8231,
-              "oferta_neta_referencia_mw": 4190.2231,
-              "diferencia_referencia_mw": 267.5531
+              "generacion_nacional_mw": 4151.2831,
+              "oferta_neta_referencia_mw": 4169.6831,
+              "diferencia_referencia_mw": 269.5631
             }
           },
           "intercambio_estadistico_neto_mw": 9.2
@@ -21371,37 +21371,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4178.07,
-              "termica_mw": 1118.48,
-              "hidraulica_mw": 2656.98,
+              "demanda_servida_mw": 4161.05,
+              "termica_mw": 1120.35,
+              "hidraulica_mw": 2640.71,
               "renovable_mw": 56.4964,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 3831.9564,
-              "oferta_neta_referencia_mw": 3831.9564,
-              "diferencia_referencia_mw": -346.1136
+              "generacion_nacional_mw": 3817.5564,
+              "oferta_neta_referencia_mw": 3817.5564,
+              "diferencia_referencia_mw": -343.4936
             },
             "central": {
-              "demanda_servida_mw": 4053.89,
-              "termica_mw": 1166.82,
-              "hidraulica_mw": 2815.33,
+              "demanda_servida_mw": 4036.88,
+              "termica_mw": 1168.69,
+              "hidraulica_mw": 2799.06,
               "renovable_mw": 57.1665,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4039.3165,
-              "oferta_neta_referencia_mw": 4039.3165,
-              "diferencia_referencia_mw": -14.5735
+              "generacion_nacional_mw": 4024.9165,
+              "oferta_neta_referencia_mw": 4024.9165,
+              "diferencia_referencia_mw": -11.9635
             },
             "favorable": {
-              "demanda_servida_mw": 3929.72,
-              "termica_mw": 1215.15,
-              "hidraulica_mw": 2973.67,
+              "demanda_servida_mw": 3912.7,
+              "termica_mw": 1217.02,
+              "hidraulica_mw": 2957.41,
               "renovable_mw": 57.8365,
               "importacion_mw": 28.325,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4246.6565,
-              "oferta_neta_referencia_mw": 4274.9815,
-              "diferencia_referencia_mw": 345.2615
+              "generacion_nacional_mw": 4232.2665,
+              "oferta_neta_referencia_mw": 4260.5915,
+              "diferencia_referencia_mw": 347.8915
             }
           },
           "intercambio_estadistico_neto_mw": 14.1625
@@ -22162,23 +22162,23 @@
         "estres": {
           "diferencia_minima_mw": -907.4486,
           "hora_minima": "20:00",
-          "diferencia_integrada_mwh": -16296.24,
+          "diferencia_integrada_mwh": -16293.11,
           "demanda_pico_mw": 5314.79,
-          "oferta_media_mw": 3812.84
+          "oferta_media_mw": 3811.83
         },
         "central": {
           "diferencia_minima_mw": -12.8189,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 93.16,
+          "diferencia_integrada_mwh": 96.31,
           "demanda_pico_mw": 5136.49,
-          "oferta_media_mw": 4329.72
+          "oferta_media_mw": 4328.7
         },
         "favorable": {
           "diferencia_minima_mw": 469.456,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 16004.31,
+          "diferencia_integrada_mwh": 16007.44,
           "demanda_pico_mw": 4486.24,
-          "oferta_media_mw": 4531.94
+          "oferta_media_mw": 4530.93
         }
       },
       "intervalos": [
@@ -23295,37 +23295,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4939.05,
-              "termica_mw": 1116.65,
-              "hidraulica_mw": 3110.15,
+              "demanda_servida_mw": 4920.19,
+              "termica_mw": 1119.35,
+              "hidraulica_mw": 3090.62,
               "renovable_mw": 21.1905,
               "importacion_mw": 0.0,
               "exportacion_mw": 10.905,
-              "generacion_nacional_mw": 4247.9905,
-              "oferta_neta_referencia_mw": 4237.0855,
-              "diferencia_referencia_mw": -701.9645
+              "generacion_nacional_mw": 4231.1605,
+              "oferta_neta_referencia_mw": 4220.2555,
+              "diferencia_referencia_mw": -699.9345
             },
             "central": {
-              "demanda_servida_mw": 4804.53,
-              "termica_mw": 1196.11,
-              "hidraulica_mw": 3594.54,
+              "demanda_servida_mw": 4785.68,
+              "termica_mw": 1198.82,
+              "hidraulica_mw": 3575.01,
               "renovable_mw": 46.9298,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4837.5798,
-              "oferta_neta_referencia_mw": 4837.5798,
-              "diferencia_referencia_mw": 33.0498
+              "generacion_nacional_mw": 4820.7598,
+              "oferta_neta_referencia_mw": 4820.7598,
+              "diferencia_referencia_mw": 35.0798
             },
             "favorable": {
-              "demanda_servida_mw": 4321.33,
-              "termica_mw": 1220.81,
-              "hidraulica_mw": 3652.36,
+              "demanda_servida_mw": 4302.48,
+              "termica_mw": 1223.52,
+              "hidraulica_mw": 3632.83,
               "renovable_mw": 75.0079,
               "importacion_mw": 13.893,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4948.1779,
-              "oferta_neta_referencia_mw": 4962.0709,
-              "diferencia_referencia_mw": 640.7409
+              "generacion_nacional_mw": 4931.3579,
+              "oferta_neta_referencia_mw": 4945.2509,
+              "diferencia_referencia_mw": 642.7709
             }
           },
           "intercambio_estadistico_neto_mw": 0.4311
@@ -23336,37 +23336,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5019.66,
-              "termica_mw": 1144.26,
-              "hidraulica_mw": 3056.89,
+              "demanda_servida_mw": 4998.99,
+              "termica_mw": 1147.32,
+              "hidraulica_mw": 3035.0,
               "renovable_mw": 29.2805,
               "importacion_mw": 0.0,
               "exportacion_mw": 13.706,
-              "generacion_nacional_mw": 4230.4305,
-              "oferta_neta_referencia_mw": 4216.7245,
-              "diferencia_referencia_mw": -802.9355
+              "generacion_nacional_mw": 4211.6005,
+              "oferta_neta_referencia_mw": 4197.8945,
+              "diferencia_referencia_mw": -801.0955
             },
             "central": {
-              "demanda_servida_mw": 4861.15,
-              "termica_mw": 1190.23,
-              "hidraulica_mw": 3645.89,
+              "demanda_servida_mw": 4840.48,
+              "termica_mw": 1193.3,
+              "hidraulica_mw": 3624.0,
               "renovable_mw": 43.0551,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4879.1751,
-              "oferta_neta_referencia_mw": 4879.1751,
-              "diferencia_referencia_mw": 18.0251
+              "generacion_nacional_mw": 4860.3551,
+              "oferta_neta_referencia_mw": 4860.3551,
+              "diferencia_referencia_mw": 19.8751
             },
             "favorable": {
-              "demanda_servida_mw": 4273.06,
-              "termica_mw": 1223.98,
-              "hidraulica_mw": 3756.71,
+              "demanda_servida_mw": 4252.39,
+              "termica_mw": 1227.05,
+              "hidraulica_mw": 3734.82,
               "renovable_mw": 70.3897,
               "importacion_mw": 9.026,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5051.0797,
-              "oferta_neta_referencia_mw": 5060.1057,
-              "diferencia_referencia_mw": 787.0457
+              "generacion_nacional_mw": 5032.2597,
+              "oferta_neta_referencia_mw": 5041.2857,
+              "diferencia_referencia_mw": 788.8957
             }
           },
           "intercambio_estadistico_neto_mw": -1.0024
@@ -23377,37 +23377,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5011.79,
-              "termica_mw": 1169.25,
-              "hidraulica_mw": 3135.26,
+              "demanda_servida_mw": 4996.19,
+              "termica_mw": 1170.96,
+              "hidraulica_mw": 3120.35,
               "renovable_mw": 32.4468,
               "importacion_mw": 0.0,
               "exportacion_mw": 37.35,
-              "generacion_nacional_mw": 4336.9568,
-              "oferta_neta_referencia_mw": 4299.6068,
-              "diferencia_referencia_mw": -712.1832
+              "generacion_nacional_mw": 4323.7568,
+              "oferta_neta_referencia_mw": 4286.4068,
+              "diferencia_referencia_mw": -709.7832
             },
             "central": {
-              "demanda_servida_mw": 4924.78,
-              "termica_mw": 1192.14,
-              "hidraulica_mw": 3694.09,
+              "demanda_servida_mw": 4909.18,
+              "termica_mw": 1193.86,
+              "hidraulica_mw": 3679.19,
               "renovable_mw": 37.7977,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4924.0277,
-              "oferta_neta_referencia_mw": 4924.0277,
-              "diferencia_referencia_mw": -0.7523
+              "generacion_nacional_mw": 4910.8477,
+              "oferta_neta_referencia_mw": 4910.8477,
+              "diferencia_referencia_mw": 1.6677
             },
             "favorable": {
-              "demanda_servida_mw": 4357.75,
-              "termica_mw": 1225.77,
-              "hidraulica_mw": 3750.75,
+              "demanda_servida_mw": 4342.15,
+              "termica_mw": 1227.48,
+              "hidraulica_mw": 3735.84,
               "renovable_mw": 58.1829,
               "importacion_mw": 27.667,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5034.7029,
-              "oferta_neta_referencia_mw": 5062.3699,
-              "diferencia_referencia_mw": 704.6199
+              "generacion_nacional_mw": 5021.5029,
+              "oferta_neta_referencia_mw": 5049.1699,
+              "diferencia_referencia_mw": 707.0199
             }
           },
           "intercambio_estadistico_neto_mw": -2.2263
@@ -24168,23 +24168,23 @@
         "estres": {
           "diferencia_minima_mw": -910.4186,
           "hora_minima": "20:00",
-          "diferencia_integrada_mwh": -16347.68,
+          "diferencia_integrada_mwh": -16344.78,
           "demanda_pico_mw": 5314.79,
-          "oferta_media_mw": 3810.95
+          "oferta_media_mw": 3810.01
         },
         "central": {
           "diferencia_minima_mw": -12.8289,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 94.62,
+          "diferencia_integrada_mwh": 97.52,
           "demanda_pico_mw": 5135.93,
-          "oferta_media_mw": 4329.47
+          "oferta_media_mw": 4328.53
         },
         "favorable": {
           "diferencia_minima_mw": 471.036,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 16056.81,
+          "diferencia_integrada_mwh": 16059.71,
           "demanda_pico_mw": 4483.5,
-          "oferta_media_mw": 4532.28
+          "oferta_media_mw": 4531.34
         }
       },
       "intervalos": [
@@ -25301,37 +25301,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4939.07,
-              "termica_mw": 1116.35,
-              "hidraulica_mw": 3108.34,
+              "demanda_servida_mw": 4921.66,
+              "termica_mw": 1118.85,
+              "hidraulica_mw": 3090.31,
               "renovable_mw": 21.1905,
               "importacion_mw": 0.0,
               "exportacion_mw": 10.905,
-              "generacion_nacional_mw": 4245.8805,
-              "oferta_neta_referencia_mw": 4234.9755,
-              "diferencia_referencia_mw": -704.0945
+              "generacion_nacional_mw": 4230.3505,
+              "oferta_neta_referencia_mw": 4219.4455,
+              "diferencia_referencia_mw": -702.2145
             },
             "central": {
-              "demanda_servida_mw": 4804.11,
-              "termica_mw": 1196.08,
-              "hidraulica_mw": 3594.35,
+              "demanda_servida_mw": 4786.7,
+              "termica_mw": 1198.58,
+              "hidraulica_mw": 3576.32,
               "renovable_mw": 46.9298,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4837.3598,
-              "oferta_neta_referencia_mw": 4837.3598,
-              "diferencia_referencia_mw": 33.2498
+              "generacion_nacional_mw": 4821.8298,
+              "oferta_neta_referencia_mw": 4821.8298,
+              "diferencia_referencia_mw": 35.1298
             },
             "favorable": {
-              "demanda_servida_mw": 4319.29,
-              "termica_mw": 1220.86,
-              "hidraulica_mw": 3652.36,
+              "demanda_servida_mw": 4301.89,
+              "termica_mw": 1223.36,
+              "hidraulica_mw": 3634.33,
               "renovable_mw": 75.0079,
               "importacion_mw": 13.893,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4948.2279,
-              "oferta_neta_referencia_mw": 4962.1209,
-              "diferencia_referencia_mw": 642.8309
+              "generacion_nacional_mw": 4932.6979,
+              "oferta_neta_referencia_mw": 4946.5909,
+              "diferencia_referencia_mw": 644.7009
             }
           },
           "intercambio_estadistico_neto_mw": 0.4311
@@ -25342,37 +25342,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5019.66,
-              "termica_mw": 1144.1,
-              "hidraulica_mw": 3054.55,
+              "demanda_servida_mw": 5000.58,
+              "termica_mw": 1146.93,
+              "hidraulica_mw": 3034.34,
               "renovable_mw": 29.2805,
               "importacion_mw": 0.0,
               "exportacion_mw": 13.706,
-              "generacion_nacional_mw": 4227.9305,
-              "oferta_neta_referencia_mw": 4214.2245,
-              "diferencia_referencia_mw": -805.4355
+              "generacion_nacional_mw": 4210.5505,
+              "oferta_neta_referencia_mw": 4196.8445,
+              "diferencia_referencia_mw": -803.7355
             },
             "central": {
-              "demanda_servida_mw": 4860.62,
-              "termica_mw": 1190.22,
-              "hidraulica_mw": 3645.52,
+              "demanda_servida_mw": 4841.54,
+              "termica_mw": 1193.05,
+              "hidraulica_mw": 3625.31,
               "renovable_mw": 43.0551,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4878.7951,
-              "oferta_neta_referencia_mw": 4878.7951,
-              "diferencia_referencia_mw": 18.1751
+              "generacion_nacional_mw": 4861.4151,
+              "oferta_neta_referencia_mw": 4861.4151,
+              "diferencia_referencia_mw": 19.8751
             },
             "favorable": {
-              "demanda_servida_mw": 4270.56,
-              "termica_mw": 1224.09,
-              "hidraulica_mw": 3756.71,
+              "demanda_servida_mw": 4251.48,
+              "termica_mw": 1226.92,
+              "hidraulica_mw": 3736.51,
               "renovable_mw": 70.3897,
               "importacion_mw": 9.026,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5051.1897,
-              "oferta_neta_referencia_mw": 5060.2157,
-              "diferencia_referencia_mw": 789.6557
+              "generacion_nacional_mw": 5033.8197,
+              "oferta_neta_referencia_mw": 5042.8457,
+              "diferencia_referencia_mw": 791.3657
             }
           },
           "intercambio_estadistico_neto_mw": -1.0024
@@ -25383,37 +25383,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5011.81,
-              "termica_mw": 1169.06,
-              "hidraulica_mw": 3133.37,
+              "demanda_servida_mw": 4997.41,
+              "termica_mw": 1170.64,
+              "hidraulica_mw": 3119.61,
               "renovable_mw": 32.4468,
               "importacion_mw": 0.0,
               "exportacion_mw": 37.35,
-              "generacion_nacional_mw": 4334.8768,
-              "oferta_neta_referencia_mw": 4297.5268,
-              "diferencia_referencia_mw": -714.2832
+              "generacion_nacional_mw": 4322.6968,
+              "oferta_neta_referencia_mw": 4285.3468,
+              "diferencia_referencia_mw": -712.0632
             },
             "central": {
-              "demanda_servida_mw": 4924.51,
-              "termica_mw": 1192.03,
-              "hidraulica_mw": 3694.07,
+              "demanda_servida_mw": 4910.11,
+              "termica_mw": 1193.61,
+              "hidraulica_mw": 3680.31,
               "renovable_mw": 37.7977,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4923.8977,
-              "oferta_neta_referencia_mw": 4923.8977,
-              "diferencia_referencia_mw": -0.6123
+              "generacion_nacional_mw": 4911.7177,
+              "oferta_neta_referencia_mw": 4911.7177,
+              "diferencia_referencia_mw": 1.6077
             },
             "favorable": {
-              "demanda_servida_mw": 4355.58,
-              "termica_mw": 1225.77,
-              "hidraulica_mw": 3750.92,
+              "demanda_servida_mw": 4341.18,
+              "termica_mw": 1227.35,
+              "hidraulica_mw": 3737.16,
               "renovable_mw": 58.1829,
               "importacion_mw": 27.667,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5034.8729,
-              "oferta_neta_referencia_mw": 5062.5399,
-              "diferencia_referencia_mw": 706.9599
+              "generacion_nacional_mw": 5022.6929,
+              "oferta_neta_referencia_mw": 5050.3599,
+              "diferencia_referencia_mw": 709.1799
             }
           },
           "intercambio_estadistico_neto_mw": -2.2263
@@ -26174,23 +26174,23 @@
         "estres": {
           "diferencia_minima_mw": -912.9586,
           "hora_minima": "20:00",
-          "diferencia_integrada_mwh": -16391.79,
+          "diferencia_integrada_mwh": -16389.09,
           "demanda_pico_mw": 5314.79,
-          "oferta_media_mw": 3809.32
+          "oferta_media_mw": 3808.45
         },
         "central": {
           "diferencia_minima_mw": -12.8389,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 95.86,
+          "diferencia_integrada_mwh": 98.55,
           "demanda_pico_mw": 5135.44,
-          "oferta_media_mw": 4329.26
+          "oferta_media_mw": 4328.39
         },
         "favorable": {
           "diferencia_minima_mw": 472.396,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 16101.79,
+          "diferencia_integrada_mwh": 16104.49,
           "demanda_pico_mw": 4481.15,
-          "oferta_media_mw": 4532.57
+          "oferta_media_mw": 4531.7
         }
       },
       "intervalos": [
@@ -27307,37 +27307,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4939.09,
-              "termica_mw": 1116.1,
-              "hidraulica_mw": 3106.79,
+              "demanda_servida_mw": 4922.93,
+              "termica_mw": 1118.42,
+              "hidraulica_mw": 3090.05,
               "renovable_mw": 21.1905,
               "importacion_mw": 0.0,
               "exportacion_mw": 10.905,
-              "generacion_nacional_mw": 4244.0805,
-              "oferta_neta_referencia_mw": 4233.1755,
-              "diferencia_referencia_mw": -705.9145
+              "generacion_nacional_mw": 4229.6605,
+              "oferta_neta_referencia_mw": 4218.7555,
+              "diferencia_referencia_mw": -704.1745
             },
             "central": {
-              "demanda_servida_mw": 4803.74,
-              "termica_mw": 1196.06,
-              "hidraulica_mw": 3594.18,
+              "demanda_servida_mw": 4787.58,
+              "termica_mw": 1198.38,
+              "hidraulica_mw": 3577.44,
               "renovable_mw": 46.9298,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4837.1698,
-              "oferta_neta_referencia_mw": 4837.1698,
-              "diferencia_referencia_mw": 33.4298
+              "generacion_nacional_mw": 4822.7498,
+              "oferta_neta_referencia_mw": 4822.7498,
+              "diferencia_referencia_mw": 35.1698
             },
             "favorable": {
-              "demanda_servida_mw": 4317.54,
-              "termica_mw": 1220.91,
-              "hidraulica_mw": 3652.36,
+              "demanda_servida_mw": 4301.38,
+              "termica_mw": 1223.23,
+              "hidraulica_mw": 3635.62,
               "renovable_mw": 75.0079,
               "importacion_mw": 13.893,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4948.2779,
-              "oferta_neta_referencia_mw": 4962.1709,
-              "diferencia_referencia_mw": 644.6309
+              "generacion_nacional_mw": 4933.8579,
+              "oferta_neta_referencia_mw": 4947.7509,
+              "diferencia_referencia_mw": 646.3709
             }
           },
           "intercambio_estadistico_neto_mw": 0.4311
@@ -27348,37 +27348,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5019.66,
-              "termica_mw": 1143.96,
-              "hidraulica_mw": 3052.54,
+              "demanda_servida_mw": 5001.94,
+              "termica_mw": 1146.59,
+              "hidraulica_mw": 3033.78,
               "renovable_mw": 29.2805,
               "importacion_mw": 0.0,
               "exportacion_mw": 13.706,
-              "generacion_nacional_mw": 4225.7805,
-              "oferta_neta_referencia_mw": 4212.0745,
-              "diferencia_referencia_mw": -807.5855
+              "generacion_nacional_mw": 4209.6505,
+              "oferta_neta_referencia_mw": 4195.9445,
+              "diferencia_referencia_mw": -805.9955
             },
             "central": {
-              "demanda_servida_mw": 4860.17,
-              "termica_mw": 1190.22,
-              "hidraulica_mw": 3645.2,
+              "demanda_servida_mw": 4842.45,
+              "termica_mw": 1192.84,
+              "hidraulica_mw": 3626.44,
               "renovable_mw": 43.0551,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4878.4751,
-              "oferta_neta_referencia_mw": 4878.4751,
-              "diferencia_referencia_mw": 18.3051
+              "generacion_nacional_mw": 4862.3351,
+              "oferta_neta_referencia_mw": 4862.3351,
+              "diferencia_referencia_mw": 19.8851
             },
             "favorable": {
-              "demanda_servida_mw": 4268.42,
-              "termica_mw": 1224.18,
-              "hidraulica_mw": 3756.71,
+              "demanda_servida_mw": 4250.7,
+              "termica_mw": 1226.81,
+              "hidraulica_mw": 3737.95,
               "renovable_mw": 70.3897,
               "importacion_mw": 9.026,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5051.2797,
-              "oferta_neta_referencia_mw": 5060.3057,
-              "diferencia_referencia_mw": 791.8857
+              "generacion_nacional_mw": 5035.1497,
+              "oferta_neta_referencia_mw": 5044.1757,
+              "diferencia_referencia_mw": 793.4757
             }
           },
           "intercambio_estadistico_neto_mw": -1.0024
@@ -27389,37 +27389,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5011.82,
-              "termica_mw": 1168.9,
-              "hidraulica_mw": 3131.75,
+              "demanda_servida_mw": 4998.45,
+              "termica_mw": 1170.37,
+              "hidraulica_mw": 3118.97,
               "renovable_mw": 32.4468,
               "importacion_mw": 0.0,
               "exportacion_mw": 37.35,
-              "generacion_nacional_mw": 4333.0968,
-              "oferta_neta_referencia_mw": 4295.7468,
-              "diferencia_referencia_mw": -716.0732
+              "generacion_nacional_mw": 4321.7868,
+              "oferta_neta_referencia_mw": 4284.4368,
+              "diferencia_referencia_mw": -714.0132
             },
             "central": {
-              "demanda_servida_mw": 4924.27,
-              "termica_mw": 1191.93,
-              "hidraulica_mw": 3694.06,
+              "demanda_servida_mw": 4910.9,
+              "termica_mw": 1193.4,
+              "hidraulica_mw": 3681.28,
               "renovable_mw": 37.7977,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4923.7877,
-              "oferta_neta_referencia_mw": 4923.7877,
-              "diferencia_referencia_mw": -0.4823
+              "generacion_nacional_mw": 4912.4777,
+              "oferta_neta_referencia_mw": 4912.4777,
+              "diferencia_referencia_mw": 1.5777
             },
             "favorable": {
-              "demanda_servida_mw": 4353.72,
-              "termica_mw": 1225.77,
-              "hidraulica_mw": 3751.06,
+              "demanda_servida_mw": 4340.34,
+              "termica_mw": 1227.24,
+              "hidraulica_mw": 3738.29,
               "renovable_mw": 58.1829,
               "importacion_mw": 27.667,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5035.0129,
-              "oferta_neta_referencia_mw": 5062.6799,
-              "diferencia_referencia_mw": 708.9599
+              "generacion_nacional_mw": 5023.7129,
+              "oferta_neta_referencia_mw": 5051.3799,
+              "diferencia_referencia_mw": 711.0399
             }
           },
           "intercambio_estadistico_neto_mw": -2.2263
@@ -28180,23 +28180,23 @@
         "estres": {
           "diferencia_minima_mw": -915.1486,
           "hora_minima": "20:00",
-          "diferencia_integrada_mwh": -16429.99,
+          "diferencia_integrada_mwh": -16427.48,
           "demanda_pico_mw": 5314.79,
-          "oferta_media_mw": 3807.92
+          "oferta_media_mw": 3807.1
         },
         "central": {
           "diferencia_minima_mw": -12.8389,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 96.94,
+          "diferencia_integrada_mwh": 99.45,
           "demanda_pico_mw": 5135.03,
-          "oferta_media_mw": 4329.08
+          "oferta_media_mw": 4328.27
         },
         "favorable": {
           "diferencia_minima_mw": 473.566,
           "hora_minima": "07:00",
-          "diferencia_integrada_mwh": 16140.8,
+          "diferencia_integrada_mwh": 16143.3,
           "demanda_pico_mw": 4479.11,
-          "oferta_media_mw": 4532.83
+          "oferta_media_mw": 4532.01
         }
       },
       "intervalos": [
@@ -29313,37 +29313,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 4939.1,
-              "termica_mw": 1115.88,
-              "hidraulica_mw": 3105.44,
+              "demanda_servida_mw": 4924.02,
+              "termica_mw": 1118.05,
+              "hidraulica_mw": 3089.81,
               "renovable_mw": 21.1905,
               "importacion_mw": 0.0,
               "exportacion_mw": 10.905,
-              "generacion_nacional_mw": 4242.5105,
-              "oferta_neta_referencia_mw": 4231.6055,
-              "diferencia_referencia_mw": -707.4945
+              "generacion_nacional_mw": 4229.0505,
+              "oferta_neta_referencia_mw": 4218.1455,
+              "diferencia_referencia_mw": -705.8745
             },
             "central": {
-              "demanda_servida_mw": 4803.42,
-              "termica_mw": 1196.04,
-              "hidraulica_mw": 3594.04,
+              "demanda_servida_mw": 4788.34,
+              "termica_mw": 1198.2,
+              "hidraulica_mw": 3578.42,
               "renovable_mw": 46.9298,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4837.0098,
-              "oferta_neta_referencia_mw": 4837.0098,
-              "diferencia_referencia_mw": 33.5898
+              "generacion_nacional_mw": 4823.5498,
+              "oferta_neta_referencia_mw": 4823.5498,
+              "diferencia_referencia_mw": 35.2098
             },
             "favorable": {
-              "demanda_servida_mw": 4316.02,
-              "termica_mw": 1220.95,
-              "hidraulica_mw": 3652.36,
+              "demanda_servida_mw": 4300.94,
+              "termica_mw": 1223.11,
+              "hidraulica_mw": 3636.74,
               "renovable_mw": 75.0079,
               "importacion_mw": 13.893,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4948.3179,
-              "oferta_neta_referencia_mw": 4962.2109,
-              "diferencia_referencia_mw": 646.1909
+              "generacion_nacional_mw": 4934.8579,
+              "oferta_neta_referencia_mw": 4948.7509,
+              "diferencia_referencia_mw": 647.8109
             }
           },
           "intercambio_estadistico_neto_mw": 0.4311
@@ -29354,37 +29354,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5019.66,
-              "termica_mw": 1143.84,
-              "hidraulica_mw": 3050.8,
+              "demanda_servida_mw": 5003.12,
+              "termica_mw": 1146.29,
+              "hidraulica_mw": 3033.29,
               "renovable_mw": 29.2805,
               "importacion_mw": 0.0,
               "exportacion_mw": 13.706,
-              "generacion_nacional_mw": 4223.9205,
-              "oferta_neta_referencia_mw": 4210.2145,
-              "diferencia_referencia_mw": -809.4455
+              "generacion_nacional_mw": 4208.8605,
+              "oferta_neta_referencia_mw": 4195.1545,
+              "diferencia_referencia_mw": -807.9655
             },
             "central": {
-              "demanda_servida_mw": 4859.77,
-              "termica_mw": 1190.21,
-              "hidraulica_mw": 3644.92,
+              "demanda_servida_mw": 4843.24,
+              "termica_mw": 1192.66,
+              "hidraulica_mw": 3627.41,
               "renovable_mw": 43.0551,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4878.1851,
-              "oferta_neta_referencia_mw": 4878.1851,
-              "diferencia_referencia_mw": 18.4151
+              "generacion_nacional_mw": 4863.1251,
+              "oferta_neta_referencia_mw": 4863.1251,
+              "diferencia_referencia_mw": 19.8851
             },
             "favorable": {
-              "demanda_servida_mw": 4266.57,
-              "termica_mw": 1224.26,
-              "hidraulica_mw": 3756.71,
+              "demanda_servida_mw": 4250.03,
+              "termica_mw": 1226.71,
+              "hidraulica_mw": 3739.2,
               "renovable_mw": 70.3897,
               "importacion_mw": 9.026,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5051.3597,
-              "oferta_neta_referencia_mw": 5060.3857,
-              "diferencia_referencia_mw": 793.8157
+              "generacion_nacional_mw": 5036.2997,
+              "oferta_neta_referencia_mw": 5045.3257,
+              "diferencia_referencia_mw": 795.2957
             }
           },
           "intercambio_estadistico_neto_mw": -1.0024
@@ -29395,37 +29395,37 @@
           "origen_renovable": "mismo_tipo",
           "escenarios": {
             "estres": {
-              "demanda_servida_mw": 5011.83,
-              "termica_mw": 1168.76,
-              "hidraulica_mw": 3130.35,
+              "demanda_servida_mw": 4999.35,
+              "termica_mw": 1170.13,
+              "hidraulica_mw": 3118.42,
               "renovable_mw": 32.4468,
               "importacion_mw": 0.0,
               "exportacion_mw": 37.35,
-              "generacion_nacional_mw": 4331.5568,
-              "oferta_neta_referencia_mw": 4294.2068,
-              "diferencia_referencia_mw": -717.6232
+              "generacion_nacional_mw": 4320.9968,
+              "oferta_neta_referencia_mw": 4283.6468,
+              "diferencia_referencia_mw": -715.7032
             },
             "central": {
-              "demanda_servida_mw": 4924.07,
-              "termica_mw": 1191.85,
-              "hidraulica_mw": 3694.04,
+              "demanda_servida_mw": 4911.59,
+              "termica_mw": 1193.22,
+              "hidraulica_mw": 3682.11,
               "renovable_mw": 37.7977,
               "importacion_mw": 0.0,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 4923.6877,
-              "oferta_neta_referencia_mw": 4923.6877,
-              "diferencia_referencia_mw": -0.3823
+              "generacion_nacional_mw": 4913.1277,
+              "oferta_neta_referencia_mw": 4913.1277,
+              "diferencia_referencia_mw": 1.5377
             },
             "favorable": {
-              "demanda_servida_mw": 4352.1,
-              "termica_mw": 1225.77,
-              "hidraulica_mw": 3751.19,
+              "demanda_servida_mw": 4339.62,
+              "termica_mw": 1227.14,
+              "hidraulica_mw": 3739.26,
               "renovable_mw": 58.1829,
               "importacion_mw": 27.667,
               "exportacion_mw": 0.0,
-              "generacion_nacional_mw": 5035.1429,
-              "oferta_neta_referencia_mw": 5062.8099,
-              "diferencia_referencia_mw": 710.7099
+              "generacion_nacional_mw": 5024.5829,
+              "oferta_neta_referencia_mw": 5052.2499,
+              "diferencia_referencia_mw": 712.6299
             }
           },
           "intercambio_estadistico_neto_mw": -2.2263
