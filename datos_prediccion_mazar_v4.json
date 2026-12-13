@@ -8,23 +8,23 @@
     {
       "dias": 1,
       "n": 64,
-      "mae": 0.4720183718642731,
+      "mae": 0.4720183718642732,
       "persistencia": 0.7002812499999962,
       "mae_insumos_reales": 0.05960135080630015,
-      "p90_error": 1.013979315734302
+      "p90_error": 1.0139793157343018
     },
     {
       "dias": 2,
       "n": 63,
-      "mae": 0.8703646228744374,
+      "mae": 0.8703646228744376,
       "persistencia": 1.2730994238095263,
       "mae_insumos_reales": 0.11257166980770851,
-      "p90_error": 1.8593138272487204
+      "p90_error": 1.85931382724872
     },
     {
       "dias": 3,
       "n": 62,
-      "mae": 1.2383726066836405,
+      "mae": 1.2383726066836402,
       "persistencia": 1.8193152096774214,
       "mae_insumos_reales": 0.15965913446930943,
       "p90_error": 2.612820307173862
@@ -35,7 +35,7 @@
       "mae": 1.5341943601943528,
       "persistencia": 2.2794679180327964,
       "mae_insumos_reales": 0.20374209316692263,
-      "p90_error": 2.9992727966550636
+      "p90_error": 2.999272796655063
     },
     {
       "dias": 5,
@@ -50,11 +50,11 @@
   "cota_origen": 2128.535,
   "energia_observada": 738.7396840000001,
   "energia_diaria_predicha": [
-    1199.0165193475368,
-    1118.5574514852356,
-    1114.9840428444563,
-    1195.1005668339258,
-    1324.6308255321403
+    1199.0165193475382,
+    1118.5574514852292,
+    1114.984042844456,
+    1195.100566833928,
+    1324.6308255321348
   ],
   "limitaciones": [
     "Solo cota baja (<2130 m); ajuste diario no certificado como curva cota-volumen.",
@@ -67,7 +67,7 @@
     "Historico 2020-2023 fijo; desde 2024 se incorpora el historico diario V3 actualizado."
   ],
   "version": "V4 experimental",
-  "fecha_consulta": "2026-12-12T19:36:51.273412-05:00",
+  "fecha_consulta": "2026-12-12T20:06:58.505602-05:00",
   "fecha_modelo_geoglows": "2026-12-12",
   "umbral_referencia_m": 2115,
   "incertidumbre_tipo": "Referencia empirica p90 retrospectiva diaria con caudal persistente; no calibrada para GEOGloWS ni intradia.",
@@ -78,10 +78,10 @@
         "fecha": "2026-12-13 00:00:00",
         "cota": 2128.5338009912807,
         "caudal_medio": 83.83609525936758,
-        "energia_mwh": 460.2768353475367,
+        "energia_mwh": 460.27683534753805,
         "horas": 5.0,
         "horas_desde_origen": 5.0,
-        "error_p90_referencia_m": 1.013979315734302,
+        "error_p90_referencia_m": 1.0139793157343018,
         "cota_inferior_referencia": 2127.5198216755466,
         "cota_superior_referencia": 2129.547780307015,
         "alerta_en_banda_referencia": false
@@ -90,10 +90,10 @@
         "fecha": "2026-12-14 00:00:00",
         "cota": 2129.1659444557886,
         "caudal_medio": 79.57400614961448,
-        "energia_mwh": 1118.5574514852356,
+        "energia_mwh": 1118.5574514852292,
         "horas": 24.0,
         "horas_desde_origen": 29.0,
-        "error_p90_referencia_m": 1.8593138272487204,
+        "error_p90_referencia_m": 1.85931382724872,
         "cota_inferior_referencia": 2127.30663062854,
         "cota_superior_referencia": 2131.025258283037,
         "alerta_en_banda_referencia": false
@@ -102,7 +102,7 @@
         "fecha": "2026-12-15 00:00:00",
         "cota": 2129.433822547951,
         "caudal_medio": 58.1410065186868,
-        "energia_mwh": 1114.9840428444563,
+        "energia_mwh": 1114.984042844456,
         "horas": 24.0,
         "horas_desde_origen": 53.0,
         "error_p90_referencia_m": 2.612820307173862,
@@ -114,10 +114,10 @@
         "fecha": "2026-12-16 00:00:00",
         "cota": 2129.4576715262524,
         "caudal_medio": 46.92612537292348,
-        "energia_mwh": 1195.1005668339258,
+        "energia_mwh": 1195.100566833928,
         "horas": 24.0,
         "horas_desde_origen": 77.0,
-        "error_p90_referencia_m": 2.9992727966550636,
+        "error_p90_referencia_m": 2.999272796655063,
         "cota_inferior_referencia": 2126.4583987295973,
         "cota_superior_referencia": 2132.4569443229075,
         "alerta_en_banda_referencia": false
@@ -126,7 +126,7 @@
         "fecha": "2026-12-17 00:00:00",
         "cota": 2129.2802751538325,
         "caudal_medio": 40.09520614459868,
-        "energia_mwh": 1324.6308255321403,
+        "energia_mwh": 1324.6308255321348,
         "horas": 24.0,
         "horas_desde_origen": 101.0,
         "error_p90_referencia_m": 3.846985559548459,
@@ -140,10 +140,10 @@
         "fecha": "2026-12-13 00:00:00",
         "cota": 2128.5348327949027,
         "caudal_medio": 84.12565349346258,
-        "energia_mwh": 460.2768353475367,
+        "energia_mwh": 460.27683534753805,
         "horas": 5.0,
         "horas_desde_origen": 5.0,
-        "error_p90_referencia_m": 1.013979315734302,
+        "error_p90_referencia_m": 1.0139793157343018,
         "cota_inferior_referencia": 2127.5208534791686,
         "cota_superior_referencia": 2129.548812110637,
         "alerta_en_banda_referencia": false
@@ -152,10 +152,10 @@
         "fecha": "2026-12-14 00:00:00",
         "cota": 2129.104354997998,
         "caudal_medio": 75.91283993934898,
-        "energia_mwh": 1118.5574514852356,
+        "energia_mwh": 1118.5574514852292,
         "horas": 24.0,
         "horas_desde_origen": 29.0,
-        "error_p90_referencia_m": 1.8593138272487204,
+        "error_p90_referencia_m": 1.85931382724872,
         "cota_inferior_referencia": 2127.2450411707496,
         "cota_superior_referencia": 2130.9636688252467,
         "alerta_en_banda_referencia": false
@@ -164,7 +164,7 @@
         "fecha": "2026-12-15 00:00:00",
         "cota": 2129.315107719792,
         "caudal_medio": 54.80115882120926,
-        "energia_mwh": 1114.9840428444563,
+        "energia_mwh": 1114.984042844456,
         "horas": 24.0,
         "horas_desde_origen": 53.0,
         "error_p90_referencia_m": 2.612820307173862,
@@ -176,10 +176,10 @@
         "fecha": "2026-12-16 00:00:00",
         "cota": 2129.3090890135686,
         "caudal_medio": 45.17990444260362,
-        "energia_mwh": 1195.1005668339258,
+        "energia_mwh": 1195.100566833928,
         "horas": 24.0,
         "horas_desde_origen": 77.0,
-        "error_p90_referencia_m": 2.9992727966550636,
+        "error_p90_referencia_m": 2.999272796655063,
         "cota_inferior_referencia": 2126.3098162169135,
         "cota_superior_referencia": 2132.3083618102237,
         "alerta_en_banda_referencia": false
